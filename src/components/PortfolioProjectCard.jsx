@@ -11,7 +11,7 @@ const statusStyles = {
   slate: 'border-white/25 bg-black/40 text-white',
 };
 
-export const PortfolioProjectCard = ({ project, compact = false }) => {
+export const PortfolioProjectCard = ({ project, compact = false, showCapabilities = true }) => {
   const { theme } = useTheme();
   const status = PROJECT_STATUS[project.status] || PROJECT_STATUS.concept;
   const detailPath = `/realisations/${project.slug}`;
@@ -60,7 +60,7 @@ export const PortfolioProjectCard = ({ project, compact = false }) => {
           </div>
           <div className="min-w-0">
             <p className="truncate text-[10px] font-bold uppercase tracking-[0.18em] text-white/65">{project.sector}</p>
-            <h3 className="mt-1 truncate text-xl font-bold tracking-tight md:text-2xl">{project.title}</h3>
+            <h3 className="mt-1 truncate text-xl font-bold tracking-tight !text-white md:text-2xl">{project.title}</h3>
           </div>
         </div>
       </div>
@@ -70,18 +70,20 @@ export const PortfolioProjectCard = ({ project, compact = false }) => {
           {project.description}
         </p>
 
-        <div className="mt-5 grid gap-2 sm:grid-cols-2">
-          {capabilities.slice(0, 4).map((capability) => (
-            <span
-              key={capability}
-              className={`rounded-xl px-3 py-2 text-[11px] font-semibold leading-5 ${
-                theme === 'dark' ? 'bg-white/7 text-white/65' : 'bg-black/5 text-black/65'
-              }`}
-            >
-              {capability}
-            </span>
-          ))}
-        </div>
+        {showCapabilities && (
+          <div className="mt-5 grid gap-2 sm:grid-cols-2">
+            {capabilities.slice(0, 4).map((capability) => (
+              <span
+                key={capability}
+                className={`rounded-xl px-3 py-2 text-[11px] font-semibold leading-5 ${
+                  theme === 'dark' ? 'bg-white/7 text-white/65' : 'bg-black/5 text-black/65'
+                }`}
+              >
+                {capability}
+              </span>
+            ))}
+          </div>
+        )}
 
         <div className="mt-auto flex flex-wrap items-center gap-3 pt-6">
           {project.caseStudy ? (

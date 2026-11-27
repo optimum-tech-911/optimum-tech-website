@@ -2,10 +2,11 @@ import fs from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { indexableRoutes } from '../src/data/prerenderRoutes.js';
 import { buildCanonicalUrl } from '../src/data/schema.js';
+import { siteMeta } from '../src/data/siteMeta.js';
 
 // Public ownership token: deploy the matching public/*.txt file before submitting.
 export const INDEXNOW_KEY = '19f0c6f5ec0a0c3928cd8e56ecad86fe';
-const origin = 'https://optimutech.fr';
+const origin = siteMeta.url;
 const endpoint = 'https://api.indexnow.org/indexnow';
 const keyLocation = `${origin}/${INDEXNOW_KEY}.txt`;
 const noindex = /\b(?:noindex|none)\b/i;

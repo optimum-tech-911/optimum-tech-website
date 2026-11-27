@@ -9,6 +9,7 @@ import { Home } from './pages/Home.jsx';
 import { Services } from './pages/Services.jsx';
 import { SeoLandingRoute } from './pages/SeoLandingRoute.jsx';
 import { Projects } from './pages/Projects.jsx';
+import { Games } from './pages/Games.jsx';
 import { ProjectDetailPage } from './pages/ProjectDetail.jsx';
 import { SectorPage } from './pages/SectorPage.jsx';
 import { JobsPage } from './pages/Jobs.jsx';
@@ -29,6 +30,7 @@ const serverPages = {
   Services,
   SeoLandingRoute,
   Projects,
+  Games,
   ProjectDetailPage,
   SectorPage,
   JobsPage,

@@ -8,7 +8,7 @@ import { Navbar } from '../components/Navbar';
 import { PortfolioProjectCard } from '../components/PortfolioProjectCard';
 import { SEO } from '../components/SEO';
 import { useTheme } from '../context/ThemeContext';
-import { featuredProjects, homeFeaturedProjectIds, publicProjects, sectorPages } from '../data/projects';
+import { featuredProjects, homeFeaturedProjectIds, PROJECT_CATEGORIES, publicProjects, sectorPages } from '../data/projects';
 import { buildCanonicalUrl, buildCollectionPageSchema } from '../data/schema';
 import { siteMeta } from '../data/siteMeta';
 
@@ -20,11 +20,12 @@ const filters = [
   { key: 'services', label: 'Artisans & Services' },
   { key: 'auto', label: 'Auto & Garage' },
   { key: 'apps', label: 'Applications web' },
+  { key: 'games', label: PROJECT_CATEGORIES.games },
   { key: 'international', label: 'International' },
   { key: 'demo', label: 'Démos' },
 ];
 
-const statusOrder = { launched: 0, 'in-progress': 1, demo: 2, concept: 3 };
+const statusOrder = { launched: 0, beta: 1, 'in-progress': 2, demo: 3, concept: 4 };
 
 const matchesFilter = (project, filter) => {
   if (filter === 'all') return true;
@@ -70,7 +71,7 @@ export const Projects = () => {
           title: 'Réalisations web, applications et projets digitaux | Optimum Tech',
           description: 'Sites web, applications métier, dashboards et expériences digitales conçus par Optimum Tech.',
         }),
-        dateModified: '2026-10-02',
+        dateModified: '2026-11-27',
         mainEntity: {
           '@type': 'ItemList',
           name: 'Sélection des réalisations Optimum Tech',
@@ -146,6 +147,12 @@ export const Projects = () => {
               {sector.eyebrow}
             </Link>
           ))}
+          <Link
+            to="/jeux"
+            className={`rounded-xl border px-4 py-3 text-sm font-semibold transition hover:border-[#0A84FF]/40 ${theme === 'dark' ? 'border-white/10 bg-white/5' : 'border-black/10 bg-white'}`}
+          >
+            {PROJECT_CATEGORIES.games}
+          </Link>
         </nav>
 
         <section id="portfolio-grid" className="relative mx-auto mt-14 max-w-7xl scroll-mt-28" aria-labelledby="projects-grid-title">

@@ -62,7 +62,7 @@
 }
 
 .featured-work__eyebrow span::before,
-.work-card__live::before {
+.work-card__status::before {
   width: 6px;
   height: 6px;
   border-radius: 50%;
@@ -200,16 +200,20 @@
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-.work-card__live {
+.work-card__status {
   display: inline-flex;
   flex-shrink: 0;
   align-items: center;
   gap: 0.3rem;
   font-size: 0.6rem;
 }
-.work-card__live::before {
+.work-card__status::before {
   width: 4px;
   height: 4px;
+}
+
+.work-card__status:not([data-status='launched'])::before {
+  background: currentColor;
 }
 .work-card__preview {
   position: relative;

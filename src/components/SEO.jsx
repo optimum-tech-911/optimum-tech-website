@@ -1,12 +1,13 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { buildCanonicalUrl, buildEntityGraph } from '../data/schema';
+import { siteMeta } from '../data/siteMeta';
 
 export const SEO = ({
   path,
   title = '',
   description = '',
-  image = 'https://optimutech.fr/apple-touch-icon.png',
+  image = `${siteMeta.url}/apple-touch-icon.png`,
   imageAlt,
   robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   type = 'website',

@@ -7,12 +7,12 @@
       "src": "/(.*)",
       "has": [{ "type": "host", "value": "www.optimutech.fr" }],
       "status": 308,
-      "headers": { "Location": "https://optimutech.fr/$1" }
+      "headers": { "Location": "https://optimumtech.fr/$1" }
     },
     {
       "src": "/projects/?",
       "status": 308,
-      "headers": { "Location": "https://optimutech.fr/realisations" }
+      "headers": { "Location": "https://optimumtech.fr/realisations/" }
     },
     {
       "src": "/(.*)",

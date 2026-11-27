@@ -200,6 +200,7 @@ export const Navbar = () => {
         { to: '/creation-site-web', label: 'Création de site web', description: 'Sites vitrines, refontes et pages orientées conversion.' },
         { to: '/referencement-seo', label: 'Référencement SEO', description: 'SEO local, architecture et visibilité Google.' },
         { to: '/automatisation-ia', label: 'Automatisation IA', description: 'Automatisations utiles, workflows et intégrations métier.' },
+        { to: '/audit-cybersecurite', label: 'Audit de cybersécurité', description: 'Revue des accès, configurations et protections de vos systèmes.' },
       ],
     },
     {

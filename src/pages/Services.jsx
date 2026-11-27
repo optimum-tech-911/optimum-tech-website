@@ -234,6 +234,11 @@ export const Services = () => {
               title: 'Automatisation IA',
               desc: 'Page service dédiée aux entreprises qui veulent automatiser avec méthode.',
             },
+            {
+              to: '/audit-cybersecurite',
+              title: 'Audit de cybersécurité',
+              desc: 'Revue des accès, protections et configurations, avec un plan de correction priorisé.',
+            },
           ].map((item) => (
             <Link
               key={item.to}

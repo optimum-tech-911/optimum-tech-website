@@ -1,6 +1,6 @@
 export const siteMeta = {
   name: 'Optimum Tech',
-  url: 'https://optimutech.fr',
+  url: 'https://optimumtech.fr',
   phone: '+33 7 45 30 51 13',
   phoneHref: 'tel:+33745305113',
   email: 'optimum.tech.911@gmail.com',

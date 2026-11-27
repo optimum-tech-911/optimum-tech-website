@@ -22,6 +22,7 @@ export const indexableRoutes = [
   '/',
   '/services',
   '/realisations',
+  '/jeux',
   ...caseStudyProjects.map((project) => `/realisations/${project.slug}`),
   ...Object.keys(sectorPages).map((slug) => `/secteurs/${slug}`),
   '/a-propos',

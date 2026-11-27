@@ -4,7 +4,7 @@ import { INDEXNOW_KEY, runIndexNow, selectUrls } from './indexnow.mjs';
 import { indexableRoutes } from '../src/data/prerenderRoutes.js';
 import { buildCanonicalUrl } from '../src/data/schema.js';
 
-const origin = 'https://optimutech.fr';
+const origin = 'https://optimumtech.fr';
 const endpoint = 'https://api.indexnow.org/indexnow';
 const keyLocation = `${origin}/${INDEXNOW_KEY}.txt`;
 const home = buildCanonicalUrl('/');
@@ -58,7 +58,7 @@ test('failed live verification never sends a POST', async (t) => {
     ['meta noindex', home, () => page(html(home).replace('index, follow', 'NOINDEX, FOLLOW')), /prohibits indexing/],
     ['bot-specific none', home, () => page(html(home).replace("name='robots'", "name='googlebot'").replace('index, follow', 'none')), /prohibits indexing/],
     ['external redirect', home, () => new Response(null, { status: 302, headers: { Location: 'https://example.com/' } }), /outside the canonical site/],
-    ['HTTP downgrade', home, () => new Response(null, { status: 302, headers: { Location: 'http://optimutech.fr/' } }), /outside the canonical site/],
+    ['HTTP downgrade', home, () => new Response(null, { status: 302, headers: { Location: 'http://optimumtech.fr/' } }), /outside the canonical site/],
     ['redirect loop', home, () => new Response(null, { status: 302, headers: { Location: home } }), /too many redirects/],
   ];
   for (const [name, url, response, message] of cases) {
@@ -82,7 +82,7 @@ test('valid submission POSTs the exact payload once and reports 200 / 202 accura
     assert.equal(posts[0].url, endpoint);
     assert.equal(posts[0].redirect, 'manual');
     assert.deepEqual(JSON.parse(posts[0].body), {
-      host: 'optimutech.fr', key: INDEXNOW_KEY, keyLocation,
+      host: 'optimumtech.fr', key: INDEXNOW_KEY, keyLocation,
       urlList: [home, buildCanonicalUrl('/services')],
     });
     assert.match(messages.at(-1), /Acceptance does not mean pages are indexed/);

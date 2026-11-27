@@ -40,6 +40,8 @@ for (const route of indexableRoutes) {
   check(!descriptions.has(description[0]?.content), `${route}: duplicate description`);
   descriptions.add(description[0]?.content);
   check(canonical.length === 1 && canonical[0]?.href === buildCanonicalUrl(route), `${route}: canonical does not match sitemap URL`);
+  check(meta.filter((item) => item.property === 'og:url' && item.content === buildCanonicalUrl(route)).length === 1, `${route}: Open Graph URL does not match canonical`);
+  check(meta.filter((item) => item.name === 'twitter:url' && item.content === buildCanonicalUrl(route)).length === 1, `${route}: X sharing URL does not match canonical`);
   check(robots.length === 1 && !/\bnoindex\b|\bnone\b/.test(robots[0]?.content || ''), `${route}: not indexable`);
   check((html.match(/<h1\b/g) || []).length === 1, `${route}: expected one H1`);
   check(html.includes('<html lang="fr"'), `${route}: expected French HTML`);
@@ -77,7 +79,9 @@ for (const route of indexableRoutes) {
     catch { errors.push(`${route}: broken internal link ${url.pathname}`); }
   }
 
-  const localAssets = [...html.matchAll(/<(?:img|script|source)\b[^>]*src="([^"]+)"/g)].map((match) => match[1]);
+  const localAssets = [...html.matchAll(/<(?:img|script|source|video)\b[^>]*\bsrc="([^"]+)"/g)].map((match) => match[1]);
+  localAssets.push(...[...html.matchAll(/<video\b[^>]*\bposter="([^"]+)"/g)].map((match) => match[1]));
+  localAssets.push(...meta.filter((item) => item.property === 'og:image').map((item) => item.content));
   for (const match of html.matchAll(/<(?:img|source)\b[^>]*src[Ss]et="([^"]+)"/g)) {
     localAssets.push(...match[1].split(',').map((candidate) => candidate.trim().split(/\s+/)[0]));
   }

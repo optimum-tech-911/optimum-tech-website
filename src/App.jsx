@@ -21,6 +21,7 @@ export const pageLoaders = {
   Services: () => import('./pages/Services.jsx'),
   SeoLandingRoute: () => import('./pages/SeoLandingRoute.jsx'),
   Projects: () => import('./pages/Projects.jsx'),
+  Games: () => import('./pages/Games.jsx'),
   ProjectDetailPage: () => import('./pages/ProjectDetail.jsx'),
   SectorPage: () => import('./pages/SectorPage.jsx'),
   JobsPage: () => import('./pages/Jobs.jsx'),
@@ -42,6 +43,7 @@ const pageExports = {
   Services: 'Services',
   SeoLandingRoute: 'SeoLandingRoute',
   Projects: 'Projects',
+  Games: 'Games',
   ProjectDetailPage: 'ProjectDetailPage',
   SectorPage: 'SectorPage',
   JobsPage: 'JobsPage',
@@ -68,6 +70,7 @@ export const getPageKeyForPath = (pathname) => {
   if (normalizedPath === '/') return 'Home';
   if (normalizedPath === '/services') return 'Services';
   if (normalizedPath === '/projects' || normalizedPath === '/realisations') return 'Projects';
+  if (normalizedPath === '/jeux') return 'Games';
   if (normalizedPath.startsWith('/realisations/')) return 'ProjectDetailPage';
   if (normalizedPath.startsWith('/secteurs/')) return 'SectorPage';
   if (normalizedPath === '/jobs') return 'JobsPage';
@@ -106,6 +109,7 @@ export default function App({ pages = clientPages }) {
     Services,
     SeoLandingRoute,
     Projects,
+    Games,
     ProjectDetailPage,
     SectorPage,
     JobsPage,
@@ -164,6 +168,7 @@ export default function App({ pages = clientPages }) {
             <Route path="/projects" element={<Navigate to="/realisations" replace />} />
             <Route path="/realisations" element={<PageWrapper><Projects /></PageWrapper>} />
             <Route path="/realisations/:slug" element={<PageWrapper><ProjectDetailPage /></PageWrapper>} />
+            <Route path="/jeux" element={<PageWrapper><Games /></PageWrapper>} />
             <Route path="/secteurs/:sectorSlug" element={<PageWrapper><SectorPage /></PageWrapper>} />
             <Route path="/jobs" element={<PageWrapper><JobsPage /></PageWrapper>} />
             <Route path="/contact" element={<PageWrapper><Contact /></PageWrapper>} />

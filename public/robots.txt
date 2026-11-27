@@ -5,4 +5,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://optimutech.fr/sitemap.xml
+Sitemap: https://optimumtech.fr/sitemap.xml

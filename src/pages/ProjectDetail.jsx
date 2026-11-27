@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowLeft, Check, ExternalLink } from 'lucide-react';
+import { ArrowLeft, Check, ExternalLink, Play } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { ContactActions } from '../components/ContactActions';
@@ -20,6 +20,87 @@ const detailSections = [
   ['Le résultat recherché', 'outcome'],
 ];
 
+const ProjectWalkthrough = ({ title, walkthrough, theme }) => {
+  const { src, poster, linkedinUrl, description, label = 'Le projet en vidéo', width = 1600, height = 1080 } = walkthrough;
+
+  return (
+    <section
+      id="demonstration"
+      aria-labelledby="project-walkthrough-title"
+      className={`mt-12 grid scroll-mt-28 items-center gap-6 rounded-[2rem] border p-5 sm:p-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:gap-10 ${
+        theme === 'dark' ? 'border-white/10 bg-white/[0.045]' : 'border-black/10 bg-white shadow-lg shadow-black/[0.03]'
+      }`}
+    >
+      <div>
+        <h2 id="project-walkthrough-title" className="text-2xl font-bold tracking-tight md:text-3xl">
+          {label}
+        </h2>
+        {description && (
+          <p id="project-walkthrough-description" className={`mt-3 text-base leading-7 ${theme === 'dark' ? 'text-white/70' : 'text-black/70'}`}>
+            {description}
+          </p>
+        )}
+        {linkedinUrl && (
+          <a
+            href={linkedinUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-semibold underline underline-offset-4 ${theme === 'dark' ? 'text-[#66afff] hover:text-white' : 'text-[#056aca] hover:text-[#034989]'}`}
+          >
+            Voir la publication LinkedIn
+            <ExternalLink className="h-4 w-4" aria-hidden="true" />
+          </a>
+        )}
+      </div>
+      <video
+        className="block h-auto w-full rounded-2xl bg-black"
+        src={src}
+        poster={poster}
+        width={width}
+        height={height}
+        controls
+        preload="none"
+        playsInline
+        aria-label={`Démonstration de ${title}`}
+        aria-describedby={description ? 'project-walkthrough-description' : undefined}
+      >
+        <a href={src}>Ouvrir la vidéo de {title}</a>
+      </video>
+    </section>
+  );
+};
+
+const ProjectGallery = ({ gallery, theme }) => (
+  <section className="mt-12" aria-labelledby="project-gallery-title">
+    <h2 id="project-gallery-title" className="text-2xl font-bold tracking-tight md:text-3xl">{gallery.title}</h2>
+    <p className={`mt-3 max-w-3xl text-base leading-7 ${theme === 'dark' ? 'text-white/70' : 'text-black/70'}`}>
+      {gallery.description}
+    </p>
+    <div className={`mt-6 grid gap-4 ${gallery.images.length > 1 ? 'sm:grid-cols-2' : ''}`}>
+      {gallery.images.map(({ src, alt, width, height, caption }) => (
+        <figure key={src} className={`flex flex-col overflow-hidden rounded-[1.5rem] border p-4 md:p-5 ${
+          theme === 'dark' ? 'border-white/10 bg-white/[0.04]' : 'border-black/10 bg-white'
+        }`}>
+          <a href={src} target="_blank" rel="noopener noreferrer" className="rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0A84FF]">
+            <img
+              src={src}
+              alt={alt}
+              width={width}
+              height={height}
+              loading="lazy"
+              decoding="async"
+              className="mx-auto block h-auto max-h-[26rem] w-auto max-w-full rounded-xl object-contain"
+            />
+          </a>
+          <figcaption className={`mt-4 text-sm ${theme === 'dark' ? 'text-white/65' : 'text-black/65'}`}>
+            {caption}
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+);
+
 export const ProjectDetailPage = () => {
   const { slug } = useParams();
   const { theme } = useTheme();
@@ -30,9 +111,15 @@ export const ProjectDetailPage = () => {
   const caseStudy = projectCaseStudies[project.id];
   const status = PROJECT_STATUS[project.status];
   const path = `/realisations/${project.slug}`;
-  const title = `${project.title} : étude de cas | Optimum Tech`;
+  const heading = caseStudy.title || project.title;
+  const pageTitle = caseStudy.title || `${project.title} : étude de cas`;
+  const title = `${pageTitle} | Optimum Tech`;
+  const walkthrough = project.walkthrough?.src ? project.walkthrough : null;
+  const description = caseStudy.metaDescription || project.description;
+  const primaryAction = caseStudy.primaryAction ?? (project.url ? { href: project.url, label: 'Voir le projet' } : null);
+  const externalAction = /^https?:\/\//.test(primaryAction?.href ?? '');
   const isPlatform = project.category === 'apps' || project.showcase?.group === 'platforms';
-  const relatedServices = project.category === 'health' ? [
+  const defaultServices = project.category === 'health' ? [
     ['/site-internet-dentiste', 'Création de site internet pour dentiste', 'Soins, informations pratiques et parcours de contact adaptés aux patients.'],
     ['/referencement-seo', 'Référencement local du cabinet', 'Structurer les pages utiles et relier le site à votre présence locale.'],
   ] : isPlatform ? [
@@ -42,23 +129,24 @@ export const ProjectDetailPage = () => {
     ['/creation-site-web', 'Création de site internet sur mesure', 'Design, contenus et parcours pour présenter votre activité et recevoir des demandes.'],
     ['/site-internet-entreprise-locale', 'Site pour entreprise locale', 'Services, informations pratiques et prise de contact pour vos clients.'],
   ];
+  const relatedServices = caseStudy.relatedServices ?? defaultServices;
 
   return (
     <div className={`ux-page min-h-screen ${theme === 'dark' ? 'bg-[#050505] text-white' : 'bg-[#F5F5F7] text-black'}`}>
       <SEO
         path={path}
         title={title}
-        description={`${project.description} Découvrez le contexte, la solution et les fonctionnalités du projet.`}
+        description={description}
         image={`${siteMeta.url}${project.image}`}
         imageAlt={`Aperçu de ${project.title}, réalisation Optimum Tech`}
         schema={{
-          ...buildWebPageSchema({ path, title, description: project.description, dateModified: '2026-10-02' }),
+          ...buildWebPageSchema({ path, title, description, dateModified: project.updatedAt || '2026-10-02' }),
           mainEntity: {
             '@type': 'CreativeWork',
             '@id': `${buildCanonicalUrl(path)}#project`,
             name: project.title,
             description: project.description,
-            url: project.url,
+            ...(project.url ? { url: new URL(project.url, siteMeta.url).href } : {}),
             image: `${siteMeta.url}${project.image}`,
             creator: { '@id': schemaIds.organization },
           },
@@ -91,29 +179,50 @@ export const ProjectDetailPage = () => {
                   {status.label}
                 </span>
               </div>
-              <h1 className="mt-5 text-4xl font-bold tracking-[-0.05em] sm:text-5xl md:text-7xl">{project.title}</h1>
+              <h1 className="mt-5 text-4xl font-bold tracking-[-0.05em] sm:text-5xl md:text-7xl">{heading}</h1>
             </div>
             <div>
               <p className={`text-lg leading-8 md:text-xl ${theme === 'dark' ? 'text-white/65' : 'text-black/65'}`}>
                 {project.description}
               </p>
-              {project.url ? (
-                <a
-                  href={project.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#0A84FF] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#0576e6]"
-                >
-                  Voir le projet
-                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
-                </a>
-              ) : null}
+              {(primaryAction || walkthrough) && (
+                <div className="mt-6 flex flex-wrap gap-3">
+                  {primaryAction && (
+                    <a
+                      href={primaryAction.href}
+                      target={externalAction ? '_blank' : undefined}
+                      rel={externalAction ? 'noopener noreferrer' : undefined}
+                      className="inline-flex items-center gap-2 rounded-full bg-[#0A84FF] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#0576e6]"
+                    >
+                      {primaryAction.label}
+                      {externalAction ? <ExternalLink className="h-4 w-4" aria-hidden="true" /> : null}
+                    </a>
+                  )}
+                  {walkthrough && (
+                    <a
+                      href="#demonstration"
+                      className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-bold transition hover:border-[#0A84FF]/50 ${
+                        theme === 'dark' ? 'border-white/15 bg-white/5 text-white' : 'border-black/10 bg-white text-black'
+                      }`}
+                    >
+                      Voir la démonstration
+                      <Play className="h-4 w-4" aria-hidden="true" />
+                    </a>
+                  )}
+                </div>
+              )}
             </div>
           </header>
 
-          <section className="mt-12" aria-label={`Aperçu de ${project.title}`}>
-            <ProjectPreview project={project} />
-          </section>
+          {caseStudy.gallery && <ProjectGallery gallery={caseStudy.gallery} theme={theme} />}
+
+          {walkthrough ? (
+            <ProjectWalkthrough title={project.title} walkthrough={walkthrough} theme={theme} />
+          ) : (
+            <section className="mt-12" aria-label={`Aperçu de ${project.title}`}>
+              <ProjectPreview project={project} />
+            </section>
+          )}
 
           <section className="mt-20 grid gap-5 md:grid-cols-2">
             {detailSections.map(([label, key]) => (
@@ -165,8 +274,17 @@ export const ProjectDetailPage = () => {
             </aside>
           </section>
 
+          {walkthrough && project.url && project.category !== 'games' && (
+            <section className="mt-14" aria-labelledby="project-preview-title">
+              <h2 id="project-preview-title" className="mb-6 text-2xl font-bold tracking-tight md:text-3xl">Aperçu du site</h2>
+              <ProjectPreview project={project} />
+            </section>
+          )}
+
           <section className="mt-14" aria-labelledby="project-services-title">
-            <h2 id="project-services-title" className="text-2xl font-bold tracking-tight md:text-3xl">Les services pour construire votre projet</h2>
+            <h2 id="project-services-title" className="text-2xl font-bold tracking-tight md:text-3xl">
+              {project.category === 'games' ? 'À découvrir aussi' : 'Les services pour construire votre projet'}
+            </h2>
             <div className="mt-6 grid gap-4 md:grid-cols-2">
               {relatedServices.map(([url, label, description]) => (
                 <Link key={url} to={url} className={`rounded-2xl border p-6 transition hover:border-[#0A84FF]/50 ${theme === 'dark' ? 'border-white/10 bg-white/5' : 'border-black/10 bg-white'}`}>

@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, Download, Mail, MapPin, PhoneCall, Play } from 'lucide-react';
 import { Navbar } from '../components/Navbar';
-import { Hero } from '../components/Hero';
+import { Hero, HeroExpertise } from '../components/Hero';
 import { SanteSection } from '../components/SanteSection';
 import { useTheme } from '../context/ThemeContext';
 import { useI18n } from '../i18n.jsx';
@@ -12,7 +12,11 @@ import { indexableBlogPosts } from '../data/blogPosts';
 import { resourceTopics, siteMeta, trustHighlights } from '../data/siteMeta';
 import { buildWebPageSchema } from '../data/schema';
 import { ContactActions } from '../components/ContactActions';
-import { FeaturedProjects } from '../components/FeaturedProjects';
+import { PortfolioProjectCard } from '../components/PortfolioProjectCard';
+import { featuredProjects, getProjectBySlug } from '../data/projects';
+
+const homeProjects = featuredProjects.slice(0, 3);
+const technicalDemos = ['nexus-ops', 'implantstudio'].map(getProjectBySlug).filter(Boolean);
 
 export const Home = () => {
   const { theme } = useTheme();
@@ -92,7 +96,7 @@ export const Home = () => {
         keywords="Optimum Tech, développement logiciel Montpellier, logiciel sur mesure, application web sur mesure, création site web Montpellier, création site internet Montpellier, site internet dentiste, création plateforme web, agence web Hérault, création site web Sète"
         schema={buildWebPageSchema({
           path: '/',
-          dateModified: '2026-10-02',
+          dateModified: '2026-11-27',
           title: 'Logiciels, plateformes et sites web Montpellier | Optimum Tech',
           description:
             'Développement de logiciels sur mesure, plateformes et création de sites web pour entreprises et cabinets dentaires à Montpellier, Sète et dans l’Hérault.',
@@ -103,6 +107,43 @@ export const Home = () => {
       <Hero />
 
       <main className="home-main relative z-10">
+        <section aria-labelledby="featured-work-title" className={`border-b ${sectionBorder}`}>
+          <div className="mx-auto max-w-7xl px-4 py-12 md:px-6 md:py-16">
+            <div className="mb-6 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
+              <h2 id="featured-work-title" className="text-3xl font-bold tracking-tight md:text-4xl">
+                {t('home.services_eyebrow')}
+              </h2>
+              <Link
+                to="/realisations"
+                className="inline-flex min-h-11 items-center gap-2 rounded text-sm font-semibold text-[#0576e6] transition hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0A84FF] dark:text-[#79b7ff]"
+              >
+                {t('home.services_cta')}
+                <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
+              </Link>
+            </div>
+            <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              {homeProjects.map((project) => (
+                <PortfolioProjectCard key={project.id} project={project} compact showCapabilities={false} />
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="technical-demos-title" className={`border-b ${sectionBorder}`}>
+          <div className="mx-auto max-w-7xl px-4 py-10 md:px-6 md:py-12">
+            <h2 id="technical-demos-title" className="mb-6 text-2xl font-bold tracking-tight md:text-3xl">
+              {t('home.technical_demos')}
+            </h2>
+            <div className="grid max-w-4xl gap-5 md:grid-cols-2">
+              {technicalDemos.map((project) => (
+                <PortfolioProjectCard key={project.id} project={project} compact showCapabilities={false} />
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <HeroExpertise />
+
         <section aria-labelledby="monaco-rush-title" className={`border-b ${sectionBorder}`}>
           <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-8 md:px-6 lg:flex-row lg:items-center lg:justify-between">
             <div className="flex items-start gap-4 sm:items-center sm:gap-6">
@@ -142,6 +183,13 @@ export const Home = () => {
               <p className={`mt-3 text-xs leading-5 ${mutedText}`}>
                 iPhone, iPad, Android, Mac et PC. Sur iPhone, ajoute le jeu à l’écran d’accueil pour l’ouvrir comme une app.
               </p>
+              <Link
+                to="/jeux"
+                className="mt-1 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-[#0576e6] hover:underline dark:text-[#79b7ff]"
+              >
+                Voir nos jeux vidéo
+                <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
+              </Link>
             </div>
           </div>
         </section>
@@ -187,8 +235,6 @@ export const Home = () => {
             </div>
           </div>
         </section>
-
-        <FeaturedProjects />
 
         <section className={`border-y ${sectionBorder} ${isDark ? 'bg-white/[0.025]' : 'bg-white'}`}>
           <div className="mx-auto grid max-w-7xl gap-10 px-4 py-16 md:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:py-20">

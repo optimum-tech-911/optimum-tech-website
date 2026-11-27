@@ -1,5 +1,56 @@
 export const servicePages = [
   {
+    slug: 'audit-cybersecurite',
+    navLabel: 'Audit de cybersécurité',
+    heroEyebrow: 'Cybersécurité pour entreprises',
+    title: 'Audit de cybersécurité web et réseau | Optimum Tech',
+    description: 'Optimum Tech réalise des audits de sécurité sur les sites, applications et réseaux avec l’accord du propriétaire. Recevez un rapport et un plan de correction priorisé.',
+    h1: 'Audit de cybersécurité web et réseau',
+    intro: 'Nous examinons avec votre accord la configuration de vos applications, les droits d’accès aux données et la visibilité de votre réseau. Vous repartez avec des constats documentés et des corrections à mettre en œuvre dans le bon ordre.',
+    primaryKeyword: 'audit cybersécurité entreprise',
+    secondaryKeywords: ['audit sécurité site web', 'audit sécurité application web', 'sécurité réseau entreprise'],
+    updatedAt: '2026-11-25',
+    heroPrimaryLabel: 'Cadrer un audit',
+    heroTertiaryLabel: 'Voir la démonstration Nexus Ops',
+    heroTertiaryTo: '/realisations/nexus-ops',
+    benefits: [
+      'Revue des accès, permissions et configurations',
+      'Vérification des protections, journaux et sauvegardes',
+      'Rapport avec priorités et mesures de correction',
+    ],
+    sections: [
+      {
+        title: 'Définir le périmètre ensemble',
+        paragraphs: ['Nous convenons des systèmes concernés, des accès autorisés, des créneaux d’intervention et des contacts avant de commencer. Le périmètre peut couvrir un site, une application métier ou des équipements réseau que votre entreprise administre.'],
+      },
+      {
+        title: 'Vérifier les protections et les accès',
+        paragraphs: ['Nous examinons la séparation des rôles, les permissions sur les données et les paramètres de sécurité. Selon le périmètre, nous vérifions aussi la couverture des journaux, les conditions de restauration et l’inventaire des équipements.'],
+      },
+      {
+        title: 'Prioriser les corrections et vérifier leur mise en place',
+        paragraphs: ['Le rapport décrit les écarts constatés, leurs conséquences possibles et les mesures de correction. Nous passons en revue les priorités avec votre équipe et pouvons vérifier les protections après la mise en place des correctifs.'],
+      },
+    ],
+    faq: [
+      {
+        question: 'Quels systèmes peuvent être inclus dans un audit ?',
+        answer: 'Les sites, applications, configurations et réseaux pour lesquels votre organisation dispose des droits et autorisations nécessaires. Nous validons le périmètre avant le début de la mission.',
+      },
+      {
+        question: 'Que reçoit mon équipe après l’audit ?',
+        answer: 'Un rapport des constats, une liste de corrections classées par priorité et un échange de restitution pour décider qui prend en charge chaque action.',
+      },
+    ],
+    relatedLinks: [
+      { to: '/realisations/nexus-ops', label: 'Nexus Ops · Cartographie réseau' },
+      { to: '/application-web-sur-mesure', label: 'Applications web sur mesure' },
+      { to: '/contact', label: 'Parler de votre périmètre' },
+    ],
+    conversionTitle: 'Parlons du périmètre de votre audit',
+    conversionBody: 'Décrivez les systèmes concernés et les protections que vous souhaitez vérifier. Nous définirons ensemble les accès nécessaires et les résultats attendus.',
+  },
+  {
     slug: 'creation-site-web',
     navLabel: 'Création de site web',
     heroEyebrow: 'Sites web professionnels',

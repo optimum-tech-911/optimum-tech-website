@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { ArrowRight, ArrowUpRight, ExternalLink, Maximize2, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useTheme } from '../context/ThemeContext';
-import { featuredProjects } from '../data/projects';
+import { featuredProjects, PROJECT_STATUS } from '../data/projects';
 
 const groups = [
   { id: 'all', label: 'Toute la sélection' },
@@ -37,7 +37,7 @@ export const FeaturedProjects = ({ showPortfolioLink = true }) => {
       <header className="featured-work__header">
         <div>
           <p className="featured-work__eyebrow">
-            La sélection Optimum Tech <span>{featuredProjects.length} projets en ligne</span>
+            La sélection Optimum Tech <span>{featuredProjects.length} projets</span>
           </p>
           <h2 id="featured-work-title">
             Des univers singuliers.
@@ -93,14 +93,16 @@ export const FeaturedProjects = ({ showPortfolioLink = true }) => {
             style={{ '--work-accent': project.showcase.accent }}
           >
             <div className="work-card__visual">
-              <div className="work-card__browser" aria-hidden="true">
-                <span className="work-card__dots">
+              <div className="work-card__browser">
+                <span className="work-card__dots" aria-hidden="true">
                   <i />
                   <i />
                   <i />
                 </span>
-                <span className="work-card__domain">{projectDomain(project)}</span>
-                <span className="work-card__live">En ligne</span>
+                <span className="work-card__domain" aria-hidden="true">{projectDomain(project)}</span>
+                <span className="work-card__status" data-status={project.status}>
+                  {PROJECT_STATUS[project.status].label}
+                </span>
               </div>
               <button
                 type="button"

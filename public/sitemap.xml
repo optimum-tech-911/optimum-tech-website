@@ -1,726 +1,795 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://optimutech.fr/</loc>
+    <loc>https://optimumtech.fr/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/ldgenx.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/porters.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/kabamana.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/nexus-ops-room-plan.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/implantstudio-current-studio-card.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/assets/cabinet-dentaire-desktop-C_mhBrZF.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/assets/imagerie-dentaire-desktop-mj-pQbZ0.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/services/</loc>
+    <image:image>
+      <image:loc>https://optimumtech.fr/assets/online-commerce-BgEW3u93.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/assets/planning%20application-JrDTCqQm.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/assets/software-development-CPmczL_X.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/assets/optimum%20tech%20digital%20shop-_fdvQeJB.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/assets/optimum%20tech%20gaming-C3CZVbuI.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/assets/optimum%20tech%20online%20meeting-BCJHb-s8.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/ldgenx.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/porters.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/kabamana.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/krew.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/oree.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/struktur.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/lecrin-setois.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/nonails.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/cabinet-dentaire-sete.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/ufsbd34.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/dr-souidi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/abattoire-seddik.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/abev.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/sweet-serve-admin.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/camasys.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/chekroun-dental-center.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/chez-redouane.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/easy-sms.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/facturation-optimum.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/carioca-artisan-orders.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/coffre-art.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/le-petit-bougiote.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/maison-de-saney.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/medicalpost.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/medidesk.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/nutrifood-keto.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/paprasse-optimum.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/treasury-optimum.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/roadangel.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/vopa.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/monaco-rush.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/candyplanet.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/chafik-hamdi.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/dentalpole.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/guyajeux-agde.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/happy-sharing-events.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/hb-elec.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/mc-pao.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/multi-travaux-chris.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/stylook.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/acr-nov.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/team-nkg.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/boudoir-arenes.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/b-barbara.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/bien-etre-sante.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/carniceria-halal.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/digital-hub.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/dr-mallek.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/garage-deux-freres.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/garage-jean-moulin.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/georges-reception.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/halal-connect.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/hernani-harvest-hub.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/implantstudio-current-studio-card.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/isandra-coiffure.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/johan-piscines.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/boubou-digital.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/la-touche-hakima.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/artisan-web.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/artisan-elegance.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/maison-fati-gourmet.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/marcellino.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/mistral-coiffure.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/propret-lumineuse.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/alexine-cook.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/nesrine-atelier.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/nexus-ops-room-plan.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/optimum-drive.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/pharmacie-olive.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/rg-nettoyage-auto.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/ronde-des-pains.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/rose-factory.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/rs-carwash.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/secrets-de-pains.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/skysnowa.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/sun-garage.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/sansebast-boulange.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/jeux/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/monaco-rush.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/mc-pao.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/boubou-digital.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/ldgenx/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/ldgenx.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/the-porters/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/porters.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/krew-media/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/assets/cabinet-dentaire-desktop-C_mhBrZF.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/assets/imagerie-dentaire-desktop-mj-pQbZ0.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/porters.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/kabamana.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/krew.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/oree.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/struktur.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/lecrin-setois.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/nonails.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/cabinet-dentaire-sete.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/ufsbd34.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/dr-souidi.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/krew.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/services/</loc>
-    <image:image>
-      <image:loc>https://optimutech.fr/assets/online-commerce-BgEW3u93.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/assets/planning%20application-JrDTCqQm.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/assets/software-development-CPmczL_X.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/assets/optimum%20tech%20digital%20shop-_fdvQeJB.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/assets/optimum%20tech%20gaming-C3CZVbuI.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/assets/optimum%20tech%20online%20meeting-BCJHb-s8.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://optimutech.fr/realisations/</loc>
+    <loc>https://optimumtech.fr/realisations/oree-entreprises/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/porters.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/kabamana.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/krew.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/oree.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/struktur.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/lecrin-setois.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/nonails.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/cabinet-dentaire-sete.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/ufsbd34.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/dr-souidi.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/acr-nov.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/abattoire-seddik.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/abev.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/team-nkg.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/boudoir-arenes.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/b-barbara.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/bien-etre-sante.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/sweet-serve-admin.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/camasys.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/candyplanet.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/carniceria-halal.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/chafik-hamdi.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/chekroun-dental-center.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/chez-redouane.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/digital-hub.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/dentalpole.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/dr-mallek.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/easy-sms.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/facturation-optimum.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/garage-deux-freres.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/garage-jean-moulin.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/guyajeux-agde.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/halal-connect.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/happy-sharing-events.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/hb-elec.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/hernani-harvest-hub.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/isandra-coiffure.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/johan-piscines.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/boubou-digital.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/carioca-artisan-orders.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/la-touche-hakima.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/coffre-art.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/le-petit-bougiote.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/artisan-web.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/artisan-elegance.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/maison-fati-gourmet.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/maison-de-saney.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/marcellino.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/medicalpost.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/medidesk.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/mistral-coiffure.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/multi-travaux-chris.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/propret-lumineuse.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/alexine-cook.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/nesrine-atelier.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/nutrifood-keto.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/optimum-drive.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/paprasse-optimum.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/treasury-optimum.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/pharmacie-olive.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/rg-nettoyage-auto.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/roadangel.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/ronde-des-pains.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/rose-factory.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/rs-carwash.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/secrets-de-pains.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/skysnowa.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/stylook.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/sun-garage.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/sansebast-boulange.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/vopa.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/oree.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/the-porters/</loc>
+    <loc>https://optimumtech.fr/realisations/struktur-grenoble/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/porters.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/struktur.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/krew-media/</loc>
+    <loc>https://optimumtech.fr/realisations/lecrin-setois/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/krew.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/lecrin-setois.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/oree-entreprises/</loc>
+    <loc>https://optimumtech.fr/realisations/nonails/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/oree.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/nonails.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/struktur-grenoble/</loc>
+    <loc>https://optimumtech.fr/realisations/ufsbd34/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/struktur.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/ufsbd34.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/lecrin-setois/</loc>
+    <loc>https://optimumtech.fr/realisations/cabinet-dentaire-sete/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/lecrin-setois.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/cabinet-dentaire-sete.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/nonails/</loc>
+    <loc>https://optimumtech.fr/realisations/dentalpole-implantologie-parodontologie/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/nonails.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/dentalpole.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/ufsbd34/</loc>
+    <loc>https://optimumtech.fr/realisations/dr-souidi-dental/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/ufsbd34.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/dr-souidi.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/cabinet-dentaire-sete/</loc>
+    <loc>https://optimumtech.fr/realisations/le-petit-bougiote/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/cabinet-dentaire-sete.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/le-petit-bougiote.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/dentalpole-implantologie-parodontologie/</loc>
+    <loc>https://optimumtech.fr/realisations/chez-redouane-coiffeur/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/dentalpole.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/chez-redouane.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/dr-souidi-dental/</loc>
+    <loc>https://optimumtech.fr/realisations/kabamana/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/screenshots/kabamana-iphone-fr.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/screenshots/kabamana-iphone-ar.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/kabamana.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/nexus-ops/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/nexus-ops-room-plan.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/implantstudio/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/implantstudio-current-studio-card.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/implantstudio-current-command-deck.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/georges-reception/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/facturation-optimum/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/dr-souidi.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/facturation-optimum.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/le-petit-bougiote/</loc>
+    <loc>https://optimumtech.fr/realisations/treasury-optimum/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/le-petit-bougiote.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/treasury-optimum.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/chez-redouane-coiffeur/</loc>
+    <loc>https://optimumtech.fr/realisations/happy-sharing-events/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/chez-redouane.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/happy-sharing-events.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/kabamana/</loc>
+    <loc>https://optimumtech.fr/realisations/maison-de-saney/</loc>
     <lastmod>2026-10-02</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/kabamana.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/maison-de-saney.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/facturation-optimum/</loc>
-    <lastmod>2026-10-02</lastmod>
+    <loc>https://optimumtech.fr/realisations/monaco-rush/</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/mc-pao/</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/boubou-digital-optimum/</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/secteurs/cabinets-dentaires/</loc>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/facturation-optimum.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/ufsbd34.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/cabinet-dentaire-sete.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/dr-souidi.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/dentalpole.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/dr-mallek.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/chekroun-dental-center.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/pharmacie-olive.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/implantstudio-current-studio-card.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/treasury-optimum/</loc>
-    <lastmod>2026-10-02</lastmod>
+    <loc>https://optimumtech.fr/secteurs/restaurants-food/</loc>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/treasury-optimum.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/le-petit-bougiote.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/maison-fati-gourmet.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/ronde-des-pains.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/secrets-de-pains.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/sansebast-boulange.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/carniceria-halal.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/abattoire-seddik.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/hernani-harvest-hub.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/alexine-cook.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/happy-sharing-events/</loc>
-    <lastmod>2026-10-02</lastmod>
+    <loc>https://optimumtech.fr/secteurs/salons-beaute/</loc>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/happy-sharing-events.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/nonails.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/bien-etre-sante.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/chez-redouane.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/isandra-coiffure.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/mistral-coiffure.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/stylook.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/nesrine-atelier.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/boudoir-arenes.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/maison-de-saney.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/realisations/maison-de-saney/</loc>
-    <lastmod>2026-10-02</lastmod>
+    <loc>https://optimumtech.fr/secteurs/artisans-services/</loc>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/maison-de-saney.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/ldgenx.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/porters.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/krew.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/struktur.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/selected/lecrin-setois.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/la-touche-hakima.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/b-barbara.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/hb-elec.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://optimumtech.fr/projects/chafik-hamdi.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/secteurs/cabinets-dentaires/</loc>
+    <loc>https://optimumtech.fr/secteurs/applications-metier/</loc>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/ufsbd34.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/oree.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/cabinet-dentaire-sete.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/kabamana.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/dr-souidi.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/medicalpost.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/dentalpole.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/medidesk.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/dr-mallek.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/easy-sms.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/chekroun-dental-center.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/camasys.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/pharmacie-olive.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://optimutech.fr/secteurs/restaurants-food/</loc>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/le-petit-bougiote.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/vopa.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/maison-fati-gourmet.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/abev.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/ronde-des-pains.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/secrets-de-pains.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/sansebast-boulange.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/carniceria-halal.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/abattoire-seddik.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/hernani-harvest-hub.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/alexine-cook.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/nexus-ops-room-plan.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/secteurs/salons-beaute/</loc>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/nonails.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/bien-etre-sante.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/chez-redouane.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/isandra-coiffure.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/mistral-coiffure.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/stylook.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/nesrine-atelier.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/boudoir-arenes.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/maison-de-saney.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://optimutech.fr/secteurs/artisans-services/</loc>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/porters.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/krew.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/struktur.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/lecrin-setois.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/la-touche-hakima.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/b-barbara.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/hb-elec.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/chafik-hamdi.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/multi-travaux-chris.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://optimutech.fr/secteurs/applications-metier/</loc>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/oree.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/kabamana.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/medicalpost.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/medidesk.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/easy-sms.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/camasys.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/vopa.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/abev.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://optimutech.fr/projects/facturation-optimum.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://optimutech.fr/a-propos/</loc>
+    <loc>https://optimumtech.fr/a-propos/</loc>
     <lastmod>2026-10-02</lastmod>
   </url>
   <url>
-    <loc>https://optimutech.fr/contact/</loc>
+    <loc>https://optimumtech.fr/contact/</loc>
   </url>
   <url>
-    <loc>https://optimutech.fr/blog/</loc>
+    <loc>https://optimumtech.fr/blog/</loc>
     <image:image>
-      <image:loc>https://optimutech.fr/assets/presence-en-ligne-personnalisee-Bf3dYVjj.webp</image:loc>
+      <image:loc>https://optimumtech.fr/assets/presence-en-ligne-personnalisee-Bf3dYVjj.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/assets/application-web-genere-plus-C5PIwmsS.webp</image:loc>
+      <image:loc>https://optimumtech.fr/assets/application-web-genere-plus-C5PIwmsS.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/assets/intelligence-artificielle-ventes-C59XJnxs.webp</image:loc>
+      <image:loc>https://optimumtech.fr/assets/intelligence-artificielle-ventes-C59XJnxs.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/assets/cout-site-web-rentable-w46RUkhs.webp</image:loc>
+      <image:loc>https://optimumtech.fr/assets/cout-site-web-rentable-w46RUkhs.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/creation-site-web/</loc>
+    <loc>https://optimumtech.fr/audit-cybersecurite/</loc>
+    <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://optimutech.fr/referencement-seo/</loc>
+    <loc>https://optimumtech.fr/creation-site-web/</loc>
   </url>
   <url>
-    <loc>https://optimutech.fr/automatisation-ia/</loc>
+    <loc>https://optimumtech.fr/referencement-seo/</loc>
   </url>
   <url>
-    <loc>https://optimutech.fr/site-internet-dentiste/</loc>
+    <loc>https://optimumtech.fr/automatisation-ia/</loc>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/site-internet-dentiste/</loc>
     <lastmod>2026-10-01</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/cabinet-dentaire-sete.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/cabinet-dentaire-sete.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/dr-souidi.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/dr-souidi.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/ufsbd34.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/ufsbd34.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/site-internet-medecin/</loc>
+    <loc>https://optimumtech.fr/site-internet-medecin/</loc>
     <lastmod>2026-10-01</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/ufsbd34.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/ufsbd34.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/cabinet-dentaire-sete.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/cabinet-dentaire-sete.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/site-internet-entreprise-locale/</loc>
+    <loc>https://optimumtech.fr/site-internet-entreprise-locale/</loc>
     <lastmod>2026-10-01</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/porters.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/porters.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/struktur.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/struktur.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/lecrin-setois.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/lecrin-setois.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/application-web-sur-mesure/</loc>
+    <loc>https://optimumtech.fr/application-web-sur-mesure/</loc>
     <lastmod>2026-10-01</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/kabamana.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/kabamana.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/oree.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/oree.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/nonails.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/nonails.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/logiciel-sur-mesure/</loc>
+    <loc>https://optimumtech.fr/logiciel-sur-mesure/</loc>
     <lastmod>2026-10-01</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/facturation-optimum.jpg</image:loc>
+      <image:loc>https://optimumtech.fr/projects/facturation-optimum.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/oree.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/oree.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/kabamana.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/kabamana.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/creation-site-web-montpellier/</loc>
+    <loc>https://optimumtech.fr/creation-site-web-montpellier/</loc>
     <lastmod>2026-10-01</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/cabinet-dentaire-sete.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/cabinet-dentaire-sete.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/kabamana.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/kabamana.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://optimutech.fr/projects/selected/lecrin-setois.webp</image:loc>
+      <image:loc>https://optimumtech.fr/projects/selected/lecrin-setois.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/creation-site-web-sete/</loc>
+    <loc>https://optimumtech.fr/creation-site-web-sete/</loc>
   </url>
   <url>
-    <loc>https://optimutech.fr/agence-web-herault/</loc>
+    <loc>https://optimumtech.fr/agence-web-herault/</loc>
   </url>
   <url>
-    <loc>https://optimutech.fr/referencement-seo-sete/</loc>
+    <loc>https://optimumtech.fr/referencement-seo-sete/</loc>
   </url>
   <url>
-    <loc>https://optimutech.fr/automatisation-ia-occitanie/</loc>
+    <loc>https://optimumtech.fr/automatisation-ia-occitanie/</loc>
   </url>
   <url>
-    <loc>https://optimutech.fr/blog/site-internet-professionnel-entreprise-france-2026/</loc>
+    <loc>https://optimumtech.fr/blog/site-internet-professionnel-entreprise-france-2026/</loc>
     <lastmod>2026-03-27</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/assets/presence-en-ligne-personnalisee-Bf3dYVjj.webp</image:loc>
+      <image:loc>https://optimumtech.fr/assets/presence-en-ligne-personnalisee-Bf3dYVjj.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/blog/combien-coute-creation-site-web-professionnel-france/</loc>
+    <loc>https://optimumtech.fr/blog/combien-coute-creation-site-web-professionnel-france/</loc>
     <lastmod>2026-03-27</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/assets/cout-site-web-rentable-w46RUkhs.webp</image:loc>
+      <image:loc>https://optimumtech.fr/assets/cout-site-web-rentable-w46RUkhs.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/blog/application-web-sur-mesure-rentable-entreprises/</loc>
+    <loc>https://optimumtech.fr/blog/application-web-sur-mesure-rentable-entreprises/</loc>
     <lastmod>2026-10-01</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/assets/application-web-genere-plus-C5PIwmsS.webp</image:loc>
+      <image:loc>https://optimumtech.fr/assets/application-web-genere-plus-C5PIwmsS.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/blog/automatisation-intelligence-artificielle-gagner-temps-chiffre-affaires/</loc>
+    <loc>https://optimumtech.fr/blog/automatisation-intelligence-artificielle-gagner-temps-chiffre-affaires/</loc>
     <lastmod>2026-03-27</lastmod>
     <image:image>
-      <image:loc>https://optimutech.fr/assets/intelligence-artificielle-ventes-C59XJnxs.webp</image:loc>
+      <image:loc>https://optimumtech.fr/assets/intelligence-artificielle-ventes-C59XJnxs.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://optimutech.fr/blog/etre-trouve-google-entreprise-locale-france/</loc>
+    <loc>https://optimumtech.fr/blog/etre-trouve-google-entreprise-locale-france/</loc>
     <lastmod>2026-03-27</lastmod>
   </url>
   <url>
-    <loc>https://optimutech.fr/blog/combien-coute-creation-site-internet-beziers-2026/</loc>
+    <loc>https://optimumtech.fr/blog/combien-coute-creation-site-internet-beziers-2026/</loc>
     <lastmod>2026-04-07</lastmod>
   </url>
   <url>
-    <loc>https://optimutech.fr/blog/comment-choisir-son-agence-web-beziers-pieges/</loc>
+    <loc>https://optimumtech.fr/blog/comment-choisir-son-agence-web-beziers-pieges/</loc>
     <lastmod>2026-10-01</lastmod>
   </url>
   <url>
-    <loc>https://optimutech.fr/blog/pourquoi-maintenance-site-professionnel-cruciale-tpe/</loc>
+    <loc>https://optimumtech.fr/blog/pourquoi-maintenance-site-professionnel-cruciale-tpe/</loc>
     <lastmod>2026-04-07</lastmod>
   </url>
   <url>
-    <loc>https://optimutech.fr/blog/site-vitrine-ou-web-app-que-choisir-pour-son-activite/</loc>
+    <loc>https://optimumtech.fr/blog/site-vitrine-ou-web-app-que-choisir-pour-son-activite/</loc>
     <lastmod>2026-05-14</lastmod>
   </url>
   <url>
-    <loc>https://optimutech.fr/blog/comment-une-entreprise-locale-transforme-son-site-en-demandes-de-contact/</loc>
+    <loc>https://optimumtech.fr/blog/comment-une-entreprise-locale-transforme-son-site-en-demandes-de-contact/</loc>
     <lastmod>2026-05-14</lastmod>
   </url>
   <url>
-    <loc>https://optimutech.fr/blog/erreurs-qui-font-perdre-des-clients-sur-un-site-professionnel/</loc>
+    <loc>https://optimumtech.fr/blog/erreurs-qui-font-perdre-des-clients-sur-un-site-professionnel/</loc>
     <lastmod>2026-05-14</lastmod>
   </url>
   <url>
-    <loc>https://optimutech.fr/blog/seo-local-entreprise-ce-qu-il-faut-vraiment-comprendre/</loc>
+    <loc>https://optimumtech.fr/blog/seo-local-entreprise-ce-qu-il-faut-vraiment-comprendre/</loc>
     <lastmod>2026-05-14</lastmod>
   </url>
   <url>
-    <loc>https://optimutech.fr/blog/google-business-profile-et-site-web-comment-les-deux-travaillent-ensemble/</loc>
+    <loc>https://optimumtech.fr/blog/google-business-profile-et-site-web-comment-les-deux-travaillent-ensemble/</loc>
     <lastmod>2026-05-14</lastmod>
   </url>
 </urlset>
