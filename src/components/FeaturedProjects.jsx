@@ -50,7 +50,7 @@ export const FeaturedProjects = ({ showPortfolioLink = true }) => {
           </p>
         </div>
         {showPortfolioLink && (
-          <Link to="/realisations" className="featured-work__all-link">
+          <Link to="/realisations/" className="featured-work__all-link">
             Toutes nos réalisations <ArrowUpRight size={18} aria-hidden="true" />
           </Link>
         )}
@@ -128,7 +128,7 @@ export const FeaturedProjects = ({ showPortfolioLink = true }) => {
             <div className="work-card__body">
               <p className="work-card__label">{project.showcase.label}</p>
               <h3>
-                <Link to={`/realisations/${project.slug}`}>{project.title}</Link>
+                <Link to={`/realisations/${project.slug}/`}>{project.title}</Link>
               </h3>
               <p className="work-card__description">{project.description}</p>
               <ul className="work-card__capabilities" aria-label="Points clés du projet">
@@ -138,7 +138,7 @@ export const FeaturedProjects = ({ showPortfolioLink = true }) => {
               </ul>
               <div className="work-card__actions">
                 <Link
-                  to={`/realisations/${project.slug}`}
+                  to={`/realisations/${project.slug}/`}
                   data-analytics-category="project"
                   data-analytics-project={project.id}
                   data-analytics-label={project.title}

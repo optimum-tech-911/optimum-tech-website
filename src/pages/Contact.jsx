@@ -12,6 +12,7 @@ import { Rocket, Send } from 'lucide-react';
 import { resourceTopics, siteMeta } from '../data/siteMeta';
 import { buildContactPageSchema } from '../data/schema';
 import { ContactActions } from '../components/ContactActions';
+import { trackContactLead } from '../utils/googleAnalytics.js';
 
 export const Contact = () => {
   const { t } = useI18n();
@@ -172,15 +173,17 @@ export const Contact = () => {
 
       const { error } = await supabase.from('messages').insert([payload]);
       if (error) throw error;
-
-      resetForm();
-      setStep('success');
     } catch (error) {
       console.error('Error sending contact request:', error);
       setSubmitError('Votre demande n’a pas pu être envoyée. Réessayez ou contactez-nous directement.');
+      return;
     } finally {
       setIsSubmitting(false);
     }
+
+    resetForm();
+    setStep('success');
+    trackContactLead();
   };
 
   const renderFormFields = () => {

@@ -3,15 +3,9 @@ import { Navigate, Routes, Route, useLocation } from 'react-router-dom';
 import { CookieBanner } from './components/CookieBanner.jsx';
 import { ScrollToTop } from './components/ScrollToTop.jsx';
 import { FloatingContact } from './components/FloatingContact.jsx';
-import { hasConsent } from './utils/cookies.js';
+import { hasConsent, subscribeToConsent } from './utils/cookies.js';
 import { installClickTracking, trackFirstPartyPageView } from './utils/analytics.js';
-import {
-  initGTM,
-  trackPageView,
-  updateAnalyticsConsent,
-  GA_MEASUREMENT_ID,
-  GTM_CONTAINER_ID,
-} from './utils/gtm.js';
+import { syncAnalyticsConsent, trackPageView } from './utils/googleAnalytics.js';
 
 const lazyPage = (loader, exportName) =>
   React.lazy(() => loader().then((module) => ({ default: module[exportName] })));
@@ -96,11 +90,30 @@ const PageLoader = () => (
   </div>
 );
 
-const PageWrapper = ({ children }) => (
-  <div id="main-content" tabIndex={-1}>
-    {children}
-  </div>
-);
+const hasAnalyticsConsent = () => hasConsent('analytics');
+const noAnalyticsConsent = () => false;
+
+const PageWrapper = ({ children }) => {
+  const { pathname, search } = useLocation();
+  const analyticsConsent = React.useSyncExternalStore(subscribeToConsent, hasAnalyticsConsent, noAnalyticsConsent);
+
+  React.useEffect(() => {
+    if (!analyticsConsent) return undefined;
+
+    // Measure after the route has loaded and Helmet has committed its title.
+    const frame = window.requestAnimationFrame(() => {
+      trackPageView();
+      trackFirstPartyPageView();
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [analyticsConsent, pathname, search]);
+
+  return (
+    <div id="main-content" tabIndex={-1}>
+      {children}
+    </div>
+  );
+};
 
 export default function App({ pages = clientPages }) {
   const location = useLocation();
@@ -133,26 +146,14 @@ export default function App({ pages = clientPages }) {
   }, []);
 
   React.useEffect(() => {
-    initGTM({ gtmId: GTM_CONTAINER_ID, gaId: GA_MEASUREMENT_ID });
-
-    if (hasConsent('analytics')) {
-      updateAnalyticsConsent(true);
-    }
+    return subscribeToConsent(syncAnalyticsConsent);
   }, []);
 
-  React.useEffect(() => installClickTracking(), []);
-
   React.useEffect(() => {
-    if (!hasConsent('analytics')) return;
+    syncAnalyticsConsent();
+  }, [location.pathname]);
 
-    trackPageView({
-      gaId: GA_MEASUREMENT_ID,
-      path: `${location.pathname}${location.search}`,
-      location: window.location.href,
-      title: document.title,
-    });
-    trackFirstPartyPageView();
-  }, [location.pathname, location.search]);
+  React.useEffect(() => installClickTracking(), []);
 
   return (
     <>

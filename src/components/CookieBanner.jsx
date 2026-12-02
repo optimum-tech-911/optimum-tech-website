@@ -1,70 +1,33 @@
 import React from 'react';
-import { setPrefs, getPrefs, hasConsent } from '../utils/cookies.js';
-import {
-  initGTM,
-  trackPageView,
-  updateAnalyticsConsent,
-  GA_MEASUREMENT_ID,
-  GTM_CONTAINER_ID,
-} from '../utils/gtm.js';
+import { setPrefs, getPrefs, hasConsent, subscribeToCookieSettings } from '../utils/cookies.js';
 import '../styles/cookies.css';
 import { useI18n } from '../i18n.jsx';
-import { trackFirstPartyPageView } from '../utils/analytics.js';
 
 export const CookieBanner = () => {
   const { t } = useI18n();
   const [visible, setVisible] = React.useState(false);
   const [openSettings, setOpenSettings] = React.useState(false);
   const [analytics, setAnalytics] = React.useState(() => hasConsent('analytics'));
-  const [canReopen, setCanReopen] = React.useState(() => !getPrefs());
-
-  React.useEffect(() => {
-    const prefs = getPrefs();
-    if (prefs && prefs.analytics) {
-      initGTM({ gtmId: GTM_CONTAINER_ID, gaId: GA_MEASUREMENT_ID });
-      updateAnalyticsConsent(true);
-    }
-    if (prefs) setCanReopen(false);
+  const showSettings = React.useCallback(() => {
+    setAnalytics(hasConsent('analytics'));
+    setOpenSettings(true);
   }, []);
+
+  React.useEffect(() => subscribeToCookieSettings(showSettings), [showSettings]);
 
   React.useEffect(() => {
     const prefs = getPrefs();
     if (prefs) return; // already decided, don't show banner
-    const timer = setTimeout(() => setVisible(true), 5000);
+    const timer = setTimeout(() => {
+      if (!getPrefs()) setVisible(true);
+    }, 5000);
     return () => clearTimeout(timer);
   }, []);
 
-  const acceptAll = () => {
-    setPrefs({ analytics: true });
-    setAnalytics(true);
-    initGTM({ gtmId: GTM_CONTAINER_ID, gaId: GA_MEASUREMENT_ID });
-    updateAnalyticsConsent(true);
-    trackPageView({ gaId: GA_MEASUREMENT_ID });
-    trackFirstPartyPageView();
-    setVisible(false);
-    setCanReopen(false);
-  };
-
-  const rejectAll = () => {
-    setPrefs({ analytics: false });
-    setAnalytics(false);
-    initGTM({ gtmId: GTM_CONTAINER_ID, gaId: GA_MEASUREMENT_ID });
-    updateAnalyticsConsent(false);
-    setVisible(false);
-    setCanReopen(false);
-  };
-
-  const saveSettings = () => {
-    setPrefs({ analytics });
-    initGTM({ gtmId: GTM_CONTAINER_ID, gaId: GA_MEASUREMENT_ID });
-    updateAnalyticsConsent(analytics);
-    if (analytics) {
-      trackPageView({ gaId: GA_MEASUREMENT_ID });
-      trackFirstPartyPageView();
-    }
+  const saveConsent = (allowed) => {
+    setPrefs({ analytics: allowed });
     setOpenSettings(false);
     setVisible(false);
-    setCanReopen(false);
   };
 
   return (
@@ -75,16 +38,16 @@ export const CookieBanner = () => {
             <div className="ot-cookie-title">{t('cookies.bannerTitle')}</div>
             <p className="ot-cookie-text">{t('cookies.bannerText')}</p>
             <div className="ot-cookie-actions">
-              <button type="button" className="ot-btn ot-btn-primary" onClick={acceptAll}>
+              <button type="button" className="ot-btn ot-btn-primary" onClick={() => saveConsent(true)}>
                 {t('cookies.acceptAll')}
               </button>
-              <button type="button" className="ot-btn ot-btn-secondary" onClick={rejectAll}>
+              <button type="button" className="ot-btn ot-btn-secondary" onClick={() => saveConsent(false)}>
                 {t('cookies.rejectAll')}
               </button>
               <button
                 type="button"
                 className="ot-btn ot-btn-tertiary"
-                onClick={() => setOpenSettings(true)}
+                onClick={showSettings}
               >
                 {t('cookies.settings')}
               </button>
@@ -93,17 +56,18 @@ export const CookieBanner = () => {
         </div>
       )}
       {openSettings && (
-        <div className="ot-cookie-modal" role="dialog" aria-modal="true">
+        <div className="ot-cookie-modal" role="dialog" aria-modal="true" aria-labelledby="cookie-settings-title">
           <div className="ot-modal-card ot-animate-in">
-            <h2 className="ot-modal-title">{t('cookies.settingsTitle')}</h2>
+            <h2 id="cookie-settings-title" className="ot-modal-title">{t('cookies.settingsTitle')}</h2>
             <div className="ot-setting">
               <div>
-                <div className="ot-setting-title">{t('cookies.analyticsTitle')}</div>
+                <div id="cookie-analytics-title" className="ot-setting-title">{t('cookies.analyticsTitle')}</div>
                 <div className="ot-setting-desc">{t('cookies.analyticsDesc')}</div>
               </div>
               <label className="ot-switch">
                 <input
                   type="checkbox"
+                  aria-labelledby="cookie-analytics-title"
                   checked={analytics}
                   onChange={(e) => setAnalytics(e.target.checked)}
                 />
@@ -111,7 +75,7 @@ export const CookieBanner = () => {
               </label>
             </div>
             <div className="ot-modal-actions">
-              <button type="button" className="ot-btn ot-btn-primary" onClick={saveSettings}>
+              <button type="button" className="ot-btn ot-btn-primary" onClick={() => saveConsent(analytics)}>
                 {t('cookies.save')}
               </button>
               <button
@@ -124,16 +88,6 @@ export const CookieBanner = () => {
             </div>
           </div>
         </div>
-      )}
-      {canReopen && (
-        <button
-          type="button"
-          className="ot-cookie-reopen"
-          aria-label={t('cookies.settings')}
-          onClick={() => setOpenSettings(true)}
-        >
-          {t('cookies.reopen')}
-        </button>
       )}
     </>
   );

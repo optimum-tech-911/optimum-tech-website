@@ -1078,12 +1078,12 @@ export const servicePages = [
 export const localPages = [
   {
     "slug": "creation-site-web-montpellier",
-    "navLabel": "Création de site web Montpellier",
+    "navLabel": "Création de site internet à Montpellier",
     "heroEyebrow": "Entreprises de Montpellier · Sites et plateformes",
-    "title": "Création site web Montpellier et site internet | Optimum Tech",
-    "description": "Création et refonte de sites internet à Montpellier pour entreprises, artisans et dentistes. Sites vitrines, plateformes web et SEO local. Voir nos projets.",
+    "title": "Création de site internet à Montpellier | Optimum Tech",
+    "description": "Création et refonte de sites internet à Montpellier. Sites vitrines, boutiques et plateformes sur mesure. Découvrez nos réalisations dans l’Hérault.",
     "h1": "Création de site web à Montpellier pour votre entreprise",
-    "intro": "Optimum Tech accompagne les entreprises de Montpellier et de l’Hérault dans la création de sites internet, la refonte et le développement de plateformes web. Nous partons de votre activité et de vos clients pour construire un site qui explique vos services, montre votre travail et facilite le contact.",
+    "intro": "Optimum Tech crée et refond des sites internet pour les entreprises de Montpellier et de l’Hérault. Présentez vos services, recevez des demandes de devis ou donnez à vos clients un espace pour suivre leurs dossiers. Nos réalisations dans le département montrent comment nous adaptons le site à ces différents usages.",
     "primaryKeyword": "création site web Montpellier",
     "secondaryKeywords": [
       "création site internet Montpellier",
@@ -1098,10 +1098,10 @@ export const localPages = [
     ],
     "caseStudySlugs": [
       "cabinet-dentaire-sete",
-      "kabamana",
-      "lecrin-setois"
+      "ldgenx",
+      "ufsbd34"
     ],
-    "caseStudyTitle": "Des réalisations dans l’Hérault et au-delà",
+    "caseStudyTitle": "Sites et plateformes réalisés dans l’Hérault",
     "sections": [
       {
         "id": "besoin-montpellier",
@@ -1118,7 +1118,7 @@ export const localPages = [
             ],
             "links": [
               {
-                "to": "/site-internet-entreprise-locale",
+                "to": "/site-internet-entreprise-locale/",
                 "label": "Site pour entreprise locale"
               }
             ]
@@ -1130,7 +1130,7 @@ export const localPages = [
             ],
             "links": [
               {
-                "to": "/site-internet-dentiste",
+                "to": "/site-internet-dentiste/",
                 "label": "Création de site pour dentiste"
               }
             ]
@@ -1142,7 +1142,7 @@ export const localPages = [
             ],
             "links": [
               {
-                "to": "/application-web-sur-mesure",
+                "to": "/application-web-sur-mesure/",
                 "label": "Création de plateforme web"
               }
             ]
@@ -1153,9 +1153,8 @@ export const localPages = [
         "id": "seo-montpellier",
         "title": "Préparer le référencement local dès la conception",
         "paragraphs": [
-          "La recherche « création de site internet Montpellier » exprime un besoin local, mais votre propre site doit surtout répondre aux recherches liées à votre activité. Nous organisons ses pages autour de vos services réels, de votre zone d’intervention et des questions que vos prospects se posent.",
-          "Titres, descriptions, URL, liens internes, contenu lisible et informations de contact forment la base du travail. Votre fiche Google doit afficher des informations cohérentes avec le site. Nous privilégions des pages distinctes utiles, sans multiplier des copies pour chaque commune.",
-          "Montpellier est le point de départ de cette offre, avec un accompagnement pour les entreprises de l’Hérault, notamment à Sète, Frontignan et Béziers. Le contenu publié pour votre entreprise doit refléter vos propres implantations et zones de service."
+          "Un prospect peut chercher une prestation, comparer les options ou vérifier si vous intervenez près de chez lui. Nous donnons une page aux prestations qui le justifient et indiquons les communes que vous desservez, avec les informations nécessaires pour vous contacter.",
+          "Nous préparons les titres, descriptions et liens internes pendant la conception. Si votre activité dispose d’une fiche Google, nous vérifions que le nom, les coordonnées et les horaires correspondent aux informations visibles sur le site."
         ]
       },
       {
@@ -1178,10 +1177,9 @@ export const localPages = [
       },
       {
         "id": "choisir-prestataire",
-        "title": "Examiner les réalisations avant de choisir",
+        "title": "Trois projets dans l’Hérault",
         "paragraphs": [
-          "Notre portfolio présente des sites, outils et plateformes avec leur statut. Vous pouvez examiner la présentation du Cabinet Dentaire Sète, les parcours de la plateforme Kabamana et le projet de conseil Happy Sharing Events, qui accompagne des entreprises en Occitanie.",
-          "Ces projets illustrent des usages, sans prétendre qu’ils se situent tous à Montpellier. Pour comparer des prestataires, regardez le travail visible, la compréhension de votre besoin, les coûts de fonctionnement et ce qui est prévu après la livraison."
+          "À Palavas-les-Flots, nous avons conçu pour LDgenX un site bilingue avec un atlas interactif des domaines d’application et un parcours de prise de rendez-vous. Le Cabinet Dentaire Sète réunit les soins, les guides patients et les demandes de rendez-vous sur son site. L’UFSBD34 dispose d’une plateforme pour présenter ses missions, publier ses actualités et gérer ses contenus."
         ]
       },
       {
@@ -1195,7 +1193,7 @@ export const localPages = [
           "title": "Créer ou refaire le site de votre entreprise",
           "body": "Expliquez votre activité, votre besoin et votre calendrier. Nous pourrons proposer une structure et préparer un devis adapté.",
           "primaryLabel": "Demander un devis à Montpellier",
-          "primaryTo": "/contact"
+          "primaryTo": "/contact/"
         }
       }
     ],
@@ -1227,33 +1225,35 @@ export const localPages = [
     ],
     "relatedLinks": [
       {
-        "to": "/site-internet-dentiste",
+        "to": "/site-internet-dentiste/",
         "label": "Sites pour dentistes de Montpellier"
       },
       {
-        "to": "/site-internet-entreprise-locale",
+        "to": "/site-internet-entreprise-locale/",
         "label": "Sites pour artisans, commerces et PME"
       },
       {
-        "to": "/application-web-sur-mesure",
+        "to": "/application-web-sur-mesure/",
         "label": "Plateformes web sur mesure"
       },
       {
-        "to": "/creation-site-web-sete",
-        "label": "Création de site web à Sète"
+        "to": "/creation-site-web-sete/",
+        "label": "Création de site internet à Sète"
       },
       {
-        "to": "/agence-web-herault",
+        "to": "/agence-web-herault/",
         "label": "Agence web dans l’Hérault"
       },
       {
-        "to": "/contact",
+        "to": "/contact/",
         "label": "Demander un devis"
       }
     ],
-    "updatedAt": "2026-10-01",
+    "updatedAt": "2026-12-02",
     "heroPrimaryLabel": "Demander un devis à Montpellier",
-    "heroPrimaryTo": "/contact",
+    "heroPrimaryTo": "/contact/",
+    "heroTertiaryLabel": "Voir les réalisations dans l’Hérault",
+    "heroTertiaryTo": "#realisations",
     "quickNav": [
       {
         "id": "besoin-montpellier",
@@ -1273,7 +1273,7 @@ export const localPages = [
       },
       {
         "id": "choisir-prestataire",
-        "label": "Examiner les réalisations avant de choisir"
+        "label": "Trois projets dans l’Hérault"
       },
       {
         "id": "contact-montpellier",
@@ -1287,73 +1287,78 @@ export const localPages = [
   },
   {
     slug: 'creation-site-web-sete',
-    navLabel: 'Création site web Sète',
-    heroEyebrow: 'Page locale Sète',
-    title: 'Création site web à Sète | Optimum Tech',
+    navLabel: 'Création de site internet à Sète',
+    heroEyebrow: 'Sète et bassin de Thau',
+    title: 'Création de site internet à Sète | Optimum Tech',
     description:
-      'Besoin d’un site web à Sète ? Optimum Tech accompagne les entreprises, commerces et indépendants avec des sites professionnels clairs, crédibles et pensés pour générer des demandes.',
-    h1: 'Création de site web à Sète',
+      'Création et refonte de sites internet à Sète et dans le bassin de Thau. Découvrez nos projets sétois pour un cabinet dentaire, un hébergement et un salon.',
+    h1: 'Création de site internet à Sète',
     intro:
-      'Cette page s’adresse aux entreprises qui veulent développer leur visibilité à Sète avec un site web professionnel, une structure claire et des appels à l’action réellement utiles.',
+      'Optimum Tech crée et refond des sites internet pour les entreprises de Sète et du bassin de Thau. Nous adaptons le site à votre activité, qu’il faille présenter des prestations, recevoir des demandes de devis ou proposer une réservation en ligne.',
     primaryKeyword: 'création site web sète',
     secondaryKeywords: ['agence web sète', 'développeur web sète', 'site internet sète'],
     benefits: [
-      'Approche locale pensée pour les entreprises de Sète et du bassin de Thau',
-      'Contenus orientés demande de devis, appel et prise de contact',
-      'Maillage vers les services clés, les pages métier et le portfolio',
-      'Conseils adaptés aux commerces, artisans et sociétés de services locales',
+      'Sites vitrines, catalogues et réservations selon votre activité',
+      'Horaires, accès et coordonnées faciles à trouver sur mobile',
+      'Pages pour vos prestations et votre zone d’intervention',
+      'Réalisations à Sète consultables en ligne',
     ],
+    heroPrimaryLabel: 'Demander un devis à Sète',
+    heroPrimaryTo: '/contact/',
+    heroTertiaryLabel: 'Voir les réalisations à Sète',
+    heroTertiaryTo: '#realisations',
+    caseStudySlugs: ['cabinet-dentaire-sete', 'lecrin-setois', 'chez-redouane-coiffeur'],
+    caseStudyTitle: 'Sites réalisés à Sète',
+    updatedAt: '2026-12-02',
     sections: [
       {
-        title: 'Une offre pensée pour les recherches locales à Sète',
+        title: 'Trois usages, trois sites sétois',
         paragraphs: [
-          'À Sète, les recherches commerciales passent souvent par des requêtes simples mais très intentionnelles : agence web Sète, création site web Sète, développeur web Sète ou référencement SEO Sète. La page doit donc être claire, crédible et utile.',
-          'Nous construisons un site qui présente vos services, votre zone d’intervention, vos réalisations et vos points de contact sans jargon inutile.',
+          'Le Cabinet Dentaire Sète présente ses soins, propose des guides pour les patients et reçoit des demandes de rendez-vous. L’Écrin Sétois réunit les photos du logement, un guide de la ville et la réservation. Chez Redouane rassemble les prestations du salon, la boutique et la réservation en ligne.',
         ],
       },
       {
-        title: 'Ce que les entreprises locales attendent vraiment',
+        title: 'Un site adapté à la façon dont vos clients vous trouvent',
         paragraphs: [
-          'Une entreprise locale a surtout besoin d’un site qui explique bien son offre, rassure rapidement sur mobile et rende le contact évident. Un design propre ne suffit pas si le message reste flou ou si les pages utiles manquent.',
-          'Le bon site à Sète est donc un site plus utile commercialement, pas seulement une vitrine décorative.',
+          'Un restaurant ou un hébergement peut rendre ses horaires, ses tarifs, son accès et sa réservation faciles à consulter avant l’arrivée à Sète. Pour un artisan du bassin de Thau, les zones desservies, les exemples de chantier et un formulaire de devis sont souvent prioritaires.',
+          'Nous construisons les pages autour des informations dont vos clients ont besoin pour prendre une décision. Si votre activité dispose d’une fiche Google, les horaires, le téléphone et l’adresse ou la zone de service doivent être cohérents avec ceux de votre site.',
         ],
       },
       {
-        title: 'Pour quels profils ?',
+        title: 'Créer un site ou reprendre l’existant',
         paragraphs: [
-          'Cette approche convient particulièrement aux artisans, restaurants, commerces, professions libérales, sociétés de services et indépendants qui veulent une vitrine plus sérieuse et plus utile commercialement.',
-          'Le site peut aussi intégrer une logique de référencement local, de réservation, de demande de devis ou de qualification de besoins.',
-        ],
-      },
-      {
-        title: 'Notre méthode à l’échelle locale',
-        paragraphs: [
-          'Nous partons des besoins réels de l’activité, de la zone couverte et des requêtes commerciales les plus pertinentes. Ensuite, nous cadrons les pages à prioriser, la structure du message et les CTA qui soutiennent vraiment la demande entrante.',
-          'Cela permet d’éviter les pages artificielles et de garder une présence locale plus crédible.',
+          'Au premier échange, nous examinons vos services, vos clients et ce qu’ils doivent pouvoir faire sur le site. Le devis précise les pages, les fonctions, les contenus à fournir ainsi que les coûts d’hébergement ou de suivi.',
+          'Pour une refonte, nous recensons les pages existantes et préparons les redirections nécessaires. Avant la mise en ligne, nous vérifions les formulaires, les liens et l’utilisation sur mobile.',
         ],
       },
     ],
     faq: [
       {
-        question: 'Pourquoi créer une page spécifique pour Sète ?',
+        question: 'Pouvez-vous refaire mon site sans changer son adresse ?',
         answer:
-          'Parce qu’elle permet de répondre précisément à une intention locale forte avec un contenu utile, des exemples de besoins locaux et un angle de conversion mieux ciblé.',
+          'Oui. Nous pouvons conserver votre nom de domaine et les adresses des pages utiles. Si certaines URL changent, nous préparons des redirections vers les nouvelles pages correspondantes.',
       },
       {
-        question: 'Cette page suffit-elle pour bien se positionner ?',
+        question: 'Pouvez-vous intégrer une réservation ou des demandes de devis ?',
         answer:
-          'Non. Elle doit s’inscrire dans un ensemble cohérent avec la page service, la page contact, le portfolio, le maillage interne et vos autres signaux de confiance.',
+          'Oui. Nous pouvons relier votre outil de réservation existant ou prévoir un formulaire adapté à votre activité. Nous définissons les informations à demander et la façon dont votre équipe reçoit chaque demande.',
+      },
+      {
+        question: 'Combien coûte la création d’un site internet à Sète ?',
+        answer:
+          'Le devis dépend du nombre de pages, des contenus à préparer et des fonctions souhaitées. Envoyez-nous votre site actuel s’il existe, les prestations à présenter et les actions que vos clients doivent pouvoir faire en ligne.',
       },
     ],
     relatedLinks: [
-      { to: '/site-internet-entreprise-locale', label: 'Site internet pour entreprise locale' },
-      { to: '/site-internet-dentiste', label: 'Site internet pour dentiste' },
-      { to: '/site-internet-medecin', label: 'Site internet pour médecin' },
-      { to: '/contact', label: 'Demander un devis à Sète' },
+      { to: '/site-internet-entreprise-locale/', label: 'Site internet pour entreprise locale' },
+      { to: '/site-internet-dentiste/', label: 'Site internet pour cabinet dentaire' },
+      { to: '/referencement-seo/', label: 'Référencement local pour votre entreprise' },
+      { to: '/creation-site-web-montpellier/', label: 'Création de site internet à Montpellier' },
+      { to: '/contact/', label: 'Demander un devis à Sète' },
     ],
-    conversionTitle: 'À Sète, un bon site doit vous rendre plus clair et plus contactable',
+    conversionTitle: 'Parlons de votre site internet à Sète',
     conversionBody:
-      'Si vous cherchez un site web à Sète qui inspire confiance et facilite les demandes entrantes, nous pouvons vous aider à cadrer la structure la plus utile pour votre activité.',
+      'Présentez-nous votre activité et ce que vos clients doivent pouvoir faire en ligne. Nous pourrons cadrer les pages et les fonctionnalités à prévoir.',
   },
   {
     slug: 'agence-web-herault',

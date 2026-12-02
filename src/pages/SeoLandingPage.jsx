@@ -142,6 +142,7 @@ export const SeoLandingPage = ({ page, categoryLabel }) => {
                   {heroTertiaryLabel && heroTertiaryTo ? (
                     <Link
                       to={heroTertiaryTo}
+                      reloadDocument={heroTertiaryTo.startsWith('#')}
                       className={`inline-flex min-h-12 items-center justify-center gap-3 rounded-xl border px-6 py-3 text-sm font-semibold transition ${
                         theme === 'dark'
                           ? 'border-white/10 bg-white/5 text-white hover:bg-white/10'

@@ -3,6 +3,7 @@ import { ArrowRight, ExternalLink } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useTheme } from '../context/ThemeContext';
 import { PROJECT_STATUS } from '../data/projects';
+import { normalizePath } from '../data/schema';
 
 const statusStyles = {
   green: 'border-[#0A84FF]/30 bg-[#0A84FF]/15 text-white',
@@ -14,7 +15,7 @@ const statusStyles = {
 export const PortfolioProjectCard = ({ project, compact = false, showCapabilities = true }) => {
   const { theme } = useTheme();
   const status = PROJECT_STATUS[project.status] || PROJECT_STATUS.concept;
-  const detailPath = `/realisations/${project.slug}`;
+  const detailPath = normalizePath(`/realisations/${project.slug}`);
   const capabilities = project.capabilities.length ? project.capabilities : project.tags;
   const initials = project.title
     .split(/\s+/)

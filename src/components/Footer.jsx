@@ -4,7 +4,9 @@ import { Globe } from 'lucide-react';
 import { useI18n, LANG_OPTIONS } from '../i18n.jsx';
 import { useTheme } from '../context/ThemeContext';
 import { ContactActions } from './ContactActions';
+import { normalizePath } from '../data/schema';
 import { siteMeta } from '../data/siteMeta';
+import { openCookieSettings } from '../utils/cookies.js';
 
 export const Footer = () => {
   const { t, lang, setLang } = useI18n();
@@ -57,7 +59,7 @@ export const Footer = () => {
               ].map((link) => (
                 <Link
                   key={link.to}
-                  to={link.to}
+                  to={normalizePath(link.to)}
                   className={`text-base transition-colors duration-300 font-light ${
                     theme === 'dark' ? 'text-white/70 hover:text-white' : 'text-black/70 hover:text-black'
                   }`}
@@ -192,9 +194,12 @@ export const Footer = () => {
         }`}>
           <p>© {currentYear} Optimum Tech. {t('footer.rights') || 'Tous droits réservés.'}</p>
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-3 md:justify-end">
-            <Link to="/privacy-policy" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`}>Confidentialité</Link>
-            <Link to="/cookie-policy" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`}>Cookies</Link>
-            <Link to="/policy" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`}>Mentions légales</Link>
+            <Link to="/privacy-policy/" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`}>Confidentialité</Link>
+            <Link to="/cookie-policy/" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`}>Cookies</Link>
+            <button type="button" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`} onClick={openCookieSettings}>
+              {t('cookies.settingsTitle')}
+            </button>
+            <Link to="/policy/" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`}>Mentions légales</Link>
           </div>
         </div>
       </div>

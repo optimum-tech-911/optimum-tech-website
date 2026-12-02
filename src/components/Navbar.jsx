@@ -5,15 +5,17 @@ import { useI18n, LANG_OPTIONS } from '../i18n.jsx';
 import { ChevronDown, Globe, Menu, Sun, Moon, X } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { PROJECT_CATEGORIES, publicProjects } from '../data/projects';
+import { normalizePath } from '../data/schema';
 
 const NavLink = ({ to, children, onClick }) => {
   const location = useLocation();
-  const active = location.pathname === to;
+  const target = normalizePath(to);
+  const active = normalizePath(location.pathname) === target;
   const { theme } = useTheme();
 
   return (
     <Link
-      to={to}
+      to={target}
       aria-current={active ? 'page' : undefined}
       onClick={(e) => {
         onClick?.(e);
@@ -50,7 +52,7 @@ const NavDropdown = ({ label, overviewTo, groups, openMenu, setOpenMenu, variant
       onMouseLeave={() => setOpenMenu(null)}
     >
       <Link
-        to={overviewTo}
+        to={normalizePath(overviewTo)}
         onFocus={() => setOpenMenu(label)}
         onClick={() => setOpenMenu(null)}
         aria-expanded={isOpen}
@@ -107,7 +109,7 @@ const NavDropdown = ({ label, overviewTo, groups, openMenu, setOpenMenu, variant
                       ) : (
                         <Link
                           key={`${group.title}-${item.label}`}
-                          to={item.to}
+                          to={normalizePath(item.to)}
                           onClick={() => setOpenMenu(null)}
                           className={className}
                         >
@@ -420,7 +422,7 @@ export const Navbar = () => {
               {primaryNavItems.map((item) => (
                 <Link
                   key={item.to}
-                  to={item.to}
+                  to={normalizePath(item.to)}
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex min-h-12 items-center rounded-xl px-3 text-base font-semibold text-white transition hover:bg-white/10"
                 >
@@ -431,7 +433,7 @@ export const Navbar = () => {
                 <div key={section.id} className="rounded-2xl border border-white/10 bg-white/[0.035] p-2">
                   <div className="flex items-center justify-between gap-3">
                     <Link
-                      to={section.overviewTo}
+                      to={normalizePath(section.overviewTo)}
                       onClick={() => {
                         setMobileMenuOpen(false);
                         setMobileSection(null);
@@ -480,7 +482,7 @@ export const Navbar = () => {
                               ) : (
                                 <Link
                                   key={`${group.title}-${item.label}`}
-                                  to={item.to}
+                                  to={normalizePath(item.to)}
                                   onClick={closeMobileMenu}
                                   className={className}
                                 >
