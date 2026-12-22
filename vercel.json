@@ -5,14 +5,23 @@
   "routes": [
     {
       "src": "/(.*)",
-      "has": [{ "type": "host", "value": "www.optimutech.fr" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.optimutech.fr"
+        }
+      ],
       "status": 308,
-      "headers": { "Location": "https://optimumtech.fr/$1" }
+      "headers": {
+        "Location": "https://optimumtech.fr/$1"
+      }
     },
     {
       "src": "/projects/?",
       "status": 308,
-      "headers": { "Location": "https://optimumtech.fr/realisations/" }
+      "headers": {
+        "Location": "https://optimumtech.fr/realisations/"
+      }
     },
     {
       "src": "/(.*)",
@@ -36,11 +45,19 @@
       "src": "/monaco-rush/(.*)",
       "continue": true,
       "headers": {
-        "Cache-Control": "no-cache",
-        "X-Robots-Tag": "noindex, nofollow"
+        "Cache-Control": "no-cache"
       }
     },
-    { "handle": "filesystem" },
+    {
+      "src": "/monaco-rush/play/(install(?:\\.html)?|404\\.html)",
+      "continue": true,
+      "headers": {
+        "X-Robots-Tag": "noindex, follow"
+      }
+    },
+    {
+      "handle": "filesystem"
+    },
     {
       "src": "/.*",
       "dest": "/404.html",

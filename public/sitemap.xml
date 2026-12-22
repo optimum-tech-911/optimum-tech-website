@@ -295,6 +295,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://optimumtech.fr/monaco-rush/</loc>
+    <image:image>
+      <image:loc>https://optimumtech.fr/monaco-rush/game-preview.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://optimumtech.fr/realisations/ldgenx/</loc>
     <lastmod>2026-11-25</lastmod>
     <image:image>

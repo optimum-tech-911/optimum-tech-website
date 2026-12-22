@@ -67,7 +67,7 @@ for (const route of indexableRoutes) {
     const url = new URL(decode(match[1]), buildCanonicalUrl(route));
     if (url.origin !== siteMeta.url) continue;
     const target = url.pathname.replace(/\/+$/, '') || '/';
-    if (staticPrerenderRoutes.includes(target)) {
+    if (staticPrerenderRoutes.includes(target) || indexableRoutes.includes(target)) {
       if (target !== route && incoming.has(target)) incoming.get(target).add(route);
       if (target === route && url.hash) {
         const fragment = decodeURIComponent(url.hash.slice(1));

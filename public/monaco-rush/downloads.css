@@ -61,3 +61,8 @@ footer p{margin:5px 0}
   .platform h2{font-size:20px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.game-preview{width:48%;max-width:560px;height:auto;flex-shrink:0;border-radius:16px;border:2px solid #073347;box-shadow:0 6px 0 #073347}
+section[aria-labelledby="about-game"]{margin-top:32px;padding:24px;border:1px solid #c8d3cd;border-radius:14px;line-height:1.6}
+section[aria-labelledby="about-game"] h2{margin-top:0}
+section[aria-labelledby="about-game"] a{color:#087a94;font-weight:650}
+@media(max-width:620px){.hero h1{max-width:none}.game-preview{width:100%;margin-top:28px}}

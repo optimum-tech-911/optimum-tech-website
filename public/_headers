@@ -11,7 +11,15 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Cache-Control: no-cache
-  X-Robots-Tag: noindex, nofollow
 
 /monaco-rush/play/sw.js
   Cache-Control: no-cache
+
+/monaco-rush/play/install.html
+  X-Robots-Tag: noindex, follow
+
+/monaco-rush/play/install
+  X-Robots-Tag: noindex, follow
+
+/monaco-rush/play/404.html
+  X-Robots-Tag: noindex, follow

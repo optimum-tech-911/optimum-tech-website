@@ -23,6 +23,7 @@ export const indexableRoutes = [
   '/services',
   '/realisations',
   '/jeux',
+  '/monaco-rush',
   ...caseStudyProjects.map((project) => `/realisations/${project.slug}`),
   ...Object.keys(sectorPages).map((slug) => `/secteurs/${slug}`),
   '/a-propos',
@@ -34,7 +35,7 @@ export const indexableRoutes = [
 ];
 
 export const staticPrerenderRoutes = [
-  ...indexableRoutes,
+  ...indexableRoutes.filter((route) => route !== '/monaco-rush'),
   '/jobs',
   '/menu',
   '/auth',
