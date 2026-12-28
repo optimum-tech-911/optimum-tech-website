@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Préférences de mesure d’audience</title>
+<script>
+  const gameOrigin = 'https://gmk.optimumtech.fr';
+  const consentKey = 'ot_cookies_prefs';
+  let connected = false;
+
+  function sendPreference() {
+    if (!connected) return;
+    let granted = false;
+    try {
+      granted = JSON.parse(localStorage.getItem(consentKey))?.analytics === true;
+    } catch {}
+    window.parent.postMessage({type:'ot:analytics:consent', granted}, gameOrigin);
+  }
+
+  window.addEventListener('message', event => {
+    if (window.parent === window || event.source !== window.parent ||
+        event.origin !== gameOrigin || event.data !== 'ot:analytics:request') return;
+    connected = true;
+    sendPreference();
+  });
+  window.addEventListener('storage', event => {
+    if (event.key === consentKey || event.key === null) sendPreference();
+  });
+</script>
+</html>

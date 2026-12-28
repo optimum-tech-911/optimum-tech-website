@@ -23,3 +23,11 @@
 
 /monaco-rush/play/404.html
   X-Robots-Tag: noindex, follow
+
+/monaco-rush/consent-bridge
+  Content-Security-Policy: frame-ancestors https://gmk.optimumtech.fr
+  X-Robots-Tag: noindex, nofollow
+
+/monaco-rush/consent-bridge.html
+  Content-Security-Policy: frame-ancestors https://gmk.optimumtech.fr
+  X-Robots-Tag: noindex, nofollow
