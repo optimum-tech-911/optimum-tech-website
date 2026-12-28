@@ -166,14 +166,14 @@ export const Home = () => {
             <div className="shrink-0 lg:max-w-sm">
               <div className="flex flex-wrap gap-3">
                 <a
-                  href="/monaco-rush/play/"
+                  href="https://gmk.optimumtech.fr/play/"
                   className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#0A84FF] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#0576e6] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0A84FF]"
                 >
                   <Play className="h-4 w-4" aria-hidden="true" />
                   Jouer maintenant
                 </a>
                 <a
-                  href="/monaco-rush/"
+                  href="https://gmk.optimumtech.fr/"
                   className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border px-5 py-3 text-sm font-bold transition hover:border-[#0A84FF] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0A84FF] ${sectionBorder}`}
                 >
                   <Download className="h-4 w-4" aria-hidden="true" />

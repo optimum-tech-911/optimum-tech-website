@@ -42,6 +42,13 @@
       }
     },
     {
+      "src": "/monaco-rush/?",
+      "status": 301,
+      "headers": {
+        "Location": "https://gmk.optimumtech.fr/"
+      }
+    },
+    {
       "src": "/monaco-rush/(.*)",
       "continue": true,
       "headers": {

@@ -422,7 +422,7 @@ export const projects = [
     sector: 'Jeux vidéo', category: 'games', type: 'Jeu d’arcade automobile',
     status: 'beta', source: 'studio', caseStudy: true, updatedAt: '2026-11-27',
     description: 'Un jeu d’arcade automobile en bêta avec neuf mini-jeux, douze voitures et des décors inspirés de Monaco.',
-    url: '/monaco-rush/',
+    url: 'https://gmk.optimumtech.fr/',
     image: '/projects/selected/monaco-rush.webp',
     imageSrcSet: '/projects/selected/monaco-rush-600.webp 600w, /projects/selected/monaco-rush.webp 1200w',
     tags: ['Arcade', 'Automobile', 'Monaco', 'Bêta'],
@@ -625,7 +625,7 @@ export const projectCaseStudies = {
   'monaco-rush': {
     title: 'Jeu d’arcade automobile jouable en ligne — Monaco Rush',
     metaDescription: 'Jouez à Monaco Rush, le jeu d’arcade automobile en bêta d’Optimum Tech. Neuf défis, douze voitures et des commandes tactiles ou clavier.',
-    primaryAction: { href: '/monaco-rush/play/', label: 'Jouer à Monaco Rush' },
+    primaryAction: { href: 'https://gmk.optimumtech.fr/play/', label: 'Jouer à Monaco Rush' },
     context: 'Monaco Rush réunit neuf mini-jeux autour de la conduite, de l’exploration et des véhicules, dans un univers inspiré de Monaco.',
     problem: 'Chaque défi doit avoir ses propres commandes et objectifs, avec une prise en main fluide sur mobile et sur ordinateur.',
     solution: 'Une bêta jouable dans le navigateur avec des commandes tactiles ou clavier, douze voitures et des médailles liées à la progression. Les défis mêlent notamment course, stationnement, photographie et secours portuaire.',
@@ -634,7 +634,7 @@ export const projectCaseStudies = {
     technologies: ['Jeu web', 'Commandes tactiles', 'Application web installable'],
     relatedServices: [
       ['/jeux', 'Jeux Optimum Tech', 'Retrouvez nos jeux, bêtas et prototypes.'],
-      ['/monaco-rush/', 'Installer ou télécharger Monaco Rush', 'Retrouvez les options d’installation et les appareils compatibles.'],
+      ['https://gmk.optimumtech.fr/', 'Installer ou télécharger Monaco Rush', 'Retrouvez les options d’installation et les appareils compatibles.'],
     ],
   },
   'mc-pao': {

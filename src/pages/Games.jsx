@@ -67,7 +67,7 @@ export const Games = () => {
               </p>
             </div>
             <a
-              href="/monaco-rush/"
+              href="https://gmk.optimumtech.fr/"
               className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-[#0568C9] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#055BB0]"
             >
               <Play className="h-4 w-4" aria-hidden="true" />
