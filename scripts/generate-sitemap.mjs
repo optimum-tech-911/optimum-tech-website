@@ -8,6 +8,7 @@ const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const distDir = path.join(rootDir, 'dist');
 const entries = [];
 let imageCount = 0;
+let videoCount = 0;
 const uniqueImages = new Set();
 
 const escapeXml = (value) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;')
@@ -53,15 +54,45 @@ for (const route of indexableRoutes) {
   }
   imageCount += images.length;
   const imageEntries = images.map((image) => `\n    <image:image>\n      <image:loc>${escapeXml(image)}</image:loc>\n    </image:image>`).join('');
-  entries.push(`  <url>\n    <loc>${escapeXml(canonical)}</loc>${lastmod ? `\n    <lastmod>${lastmod}</lastmod>` : ''}${imageEntries}\n  </url>`);
+  const video = schemaItems.find((item) => item['@type'] === 'VideoObject' && item.url === canonical);
+  let videoEntry = '';
+  if (video) {
+    const duration = Number(video.duration?.match(/^PT(\d+)S$/)?.[1]);
+    if (!video.name?.trim() || video.name.length > 100 ||
+        !video.description?.trim() || video.description.length > 2048 ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(video.uploadDate) ||
+        !Number.isInteger(duration) || duration < 1 || duration > 28800) {
+      throw new Error(`Invalid video metadata for ${route}`);
+    }
+
+    for (const asset of [video.contentUrl, video.thumbnailUrl]) {
+      const { origin, pathname } = new URL(asset);
+      if (origin !== new URL(canonical).origin) {
+        throw new Error(`Expected local video asset for ${route}: ${asset}`);
+      }
+      await fs.access(path.join(distDir, decodeURIComponent(pathname).slice(1)));
+    }
+
+    videoEntry = `
+    <video:video>
+      <video:thumbnail_loc>${escapeXml(video.thumbnailUrl)}</video:thumbnail_loc>
+      <video:title>${escapeXml(video.name)}</video:title>
+      <video:description>${escapeXml(video.description)}</video:description>
+      <video:content_loc>${escapeXml(video.contentUrl)}</video:content_loc>
+      <video:duration>${duration}</video:duration>
+      <video:publication_date>${video.uploadDate}</video:publication_date>
+    </video:video>`;
+    videoCount += 1;
+  }
+  entries.push(`  <url>\n    <loc>${escapeXml(canonical)}</loc>${lastmod ? `\n    <lastmod>${lastmod}</lastmod>` : ''}${imageEntries}${videoEntry}\n  </url>`);
 }
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 ${entries.join('\n')}
 </urlset>
 `;
 
 await fs.writeFile(path.join(rootDir, 'public', 'sitemap.xml'), xml, 'utf8');
 await fs.writeFile(path.join(distDir, 'sitemap.xml'), xml, 'utf8');
-console.log(`Sitemap generated for ${entries.length} prerendered URLs, with ${imageCount} image references (${uniqueImages.size} distinct images).`);
+console.log(`Sitemap generated for ${entries.length} prerendered URLs, with ${imageCount} image references (${uniqueImages.size} distinct images) and ${videoCount} videos.`);

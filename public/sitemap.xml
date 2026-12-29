@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://optimumtech.fr/</loc>
     <lastmod>2026-11-27</lastmod>
@@ -458,6 +458,105 @@
   <url>
     <loc>https://optimumtech.fr/realisations/boubou-digital-optimum/</loc>
     <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/ldgenx/video/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://optimumtech.fr/projects/walkthroughs/ldgenx.jpg</video:thumbnail_loc>
+      <video:title>LDgenX, un site scientifique interactif</video:title>
+      <video:description>La vidéo passe du paysage interactif aux domaines d’application, puis à l’animation autour de l’ADN et aux pages de recherche et d’équipe.</video:description>
+      <video:content_loc>https://optimumtech.fr/projects/walkthroughs/ldgenx.mp4</video:content_loc>
+      <video:duration>35</video:duration>
+      <video:publication_date>2026-11-27</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/the-porters/video/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://optimumtech.fr/projects/walkthroughs/the-porters.jpg</video:thumbnail_loc>
+      <video:title>The Porters, CMS visuel et simulateur de revenus</video:title>
+      <video:description>La démonstration part de l’éditeur visuel et des outils d’administration, puis montre le rendu public du site et le simulateur de revenus.</video:description>
+      <video:content_loc>https://optimumtech.fr/projects/walkthroughs/the-porters.mp4</video:content_loc>
+      <video:duration>45</video:duration>
+      <video:publication_date>2026-11-27</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/kabamana/video/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://optimumtech.fr/projects/walkthroughs/kabamana.jpg</video:thumbnail_loc>
+      <video:title>Kabamana, plateforme de transport de colis</video:title>
+      <video:description>Un aperçu des services web, du guide Marseille–Alger et du choix entre les profils expéditeur et transporteur.</video:description>
+      <video:content_loc>https://optimumtech.fr/projects/walkthroughs/kabamana.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-11-27</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/nexus-ops/video/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://optimumtech.fr/projects/walkthroughs/nexus-ops.jpg</video:thumbnail_loc>
+      <video:title>Nexus Ops, inventaire et supervision du réseau</video:title>
+      <video:description>Le premier aperçu montre la topologie, les indicateurs, l’inventaire et l’historique. Les adresses réseau et les identifiants des équipements sont masqués.</video:description>
+      <video:content_loc>https://optimumtech.fr/projects/walkthroughs/nexus-ops.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-11-27</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/implantstudio/video/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://optimumtech.fr/projects/walkthroughs/implantstudio.jpg</video:thumbnail_loc>
+      <video:title>ImplantStudio, manipulation gestuelle en 3D</video:title>
+      <video:description>La vidéo d’origine montre la sélection, le déplacement, le redimensionnement et la rotation d’une couronne par gestes.</video:description>
+      <video:content_loc>https://optimumtech.fr/projects/walkthroughs/implantstudio.mp4</video:content_loc>
+      <video:duration>48</video:duration>
+      <video:publication_date>2026-11-27</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/georges-reception/video/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://optimumtech.fr/projects/walkthroughs/georges-reception.jpg</video:thumbnail_loc>
+      <video:title>Georges Réception, passation de service à l’hôtel</video:title>
+      <video:description>Sur des données fictives, la vidéo suit un message client jusqu’à la consigne et à sa transmission à l’équipe suivante.</video:description>
+      <video:content_loc>https://optimumtech.fr/projects/walkthroughs/georges-reception.mp4</video:content_loc>
+      <video:duration>28</video:duration>
+      <video:publication_date>2026-11-27</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/monaco-rush/video/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://optimumtech.fr/projects/walkthroughs/monaco-rush.jpg</video:thumbnail_loc>
+      <video:title>Monaco Rush, aperçu du jeu automobile</video:title>
+      <video:description>Aperçu de Monaco Rush, le jeu d’arcade automobile d’Optimum Tech, et de ses commandes.</video:description>
+      <video:content_loc>https://optimumtech.fr/projects/walkthroughs/monaco-rush.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-11-27</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/mc-pao/video/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://optimumtech.fr/projects/walkthroughs/mc-pao.jpg</video:thumbnail_loc>
+      <video:title>MC Pao, prototype de jeu de plateforme en pixel art</video:title>
+      <video:description>Des images du prototype en mouvement, entre sauts, décors et animations du personnage.</video:description>
+      <video:content_loc>https://optimumtech.fr/projects/walkthroughs/mc-pao.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-11-27</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://optimumtech.fr/realisations/boubou-digital-optimum/video/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://optimumtech.fr/projects/walkthroughs/boubou-digital.jpg</video:thumbnail_loc>
+      <video:title>L’Aventure de Boubou, jeu éducatif en 3D</video:title>
+      <video:description>La démonstration montre une mission dans un cabinet virtuel où l’enfant apprend à reconnaître les instruments.</video:description>
+      <video:content_loc>https://optimumtech.fr/projects/walkthroughs/boubou-digital.mp4</video:content_loc>
+      <video:duration>33</video:duration>
+      <video:publication_date>2026-11-27</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://optimumtech.fr/secteurs/cabinets-dentaires/</loc>

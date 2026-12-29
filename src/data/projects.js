@@ -163,6 +163,9 @@ const project = (config) => ({
   } : {}),
 });
 
+// These walkthrough files first appeared in the November 27, 2026 portfolio release.
+const originalWalkthroughRelease = '2026-11-27';
+
 export const projects = [
   project({
     id: 'ldgenx', slug: 'ldgenx', title: 'LDgenX',
@@ -175,6 +178,9 @@ export const projects = [
     walkthrough: {
       src: '/projects/walkthroughs/ldgenx.mp4',
       poster: '/projects/walkthroughs/ldgenx.jpg',
+      title: 'LDgenX, un site scientifique interactif',
+      uploadDate: originalWalkthroughRelease,
+      durationSeconds: 35,
       width: 1440,
       height: 810,
       description: 'La vidéo passe du paysage interactif aux domaines d’application, puis à l’animation autour de l’ADN et aux pages de recherche et d’équipe.',
@@ -191,6 +197,9 @@ export const projects = [
     walkthrough: {
       src: '/projects/walkthroughs/the-porters.mp4',
       poster: '/projects/walkthroughs/the-porters.jpg',
+      title: 'The Porters, CMS visuel et simulateur de revenus',
+      uploadDate: originalWalkthroughRelease,
+      durationSeconds: 45,
       width: 1440,
       height: 810,
       linkedinUrl: 'https://www.linkedin.com/posts/sid-ahmed-larabi_daezveloppementweb-cmssurmesure-uxdesign-activity-7523492969195147264-prp0',
@@ -347,6 +356,9 @@ export const projects = [
     walkthrough: {
       src: '/projects/walkthroughs/kabamana.mp4',
       poster: '/projects/walkthroughs/kabamana.jpg',
+      title: 'Kabamana, plateforme de transport de colis',
+      uploadDate: originalWalkthroughRelease,
+      durationSeconds: 27,
       linkedinUrl: 'https://www.linkedin.com/posts/sid-ahmed-larabi_uxdesign-applicationweb-transport-activity-7524398964906049536-wAzU',
       label: 'La plateforme web en vidéo',
       description: 'Un aperçu des services web, du guide Marseille–Alger et du choix entre les profils expéditeur et transporteur.',
@@ -364,6 +376,9 @@ export const projects = [
     walkthrough: {
       src: '/projects/walkthroughs/nexus-ops.mp4',
       poster: '/projects/walkthroughs/nexus-ops.jpg',
+      title: 'Nexus Ops, inventaire et supervision du réseau',
+      uploadDate: originalWalkthroughRelease,
+      durationSeconds: 20,
       width: 1440,
       height: 810,
       linkedinUrl: 'https://www.linkedin.com/posts/sid-ahmed-larabi_visualisationdedonnaezes-raezseaux-daezveloppementlogiciel-activity-7523855372957188096--kyi',
@@ -383,6 +398,9 @@ export const projects = [
     walkthrough: {
       src: '/projects/walkthroughs/implantstudio.mp4',
       poster: '/projects/walkthroughs/implantstudio.jpg',
+      title: 'ImplantStudio, manipulation gestuelle en 3D',
+      uploadDate: originalWalkthroughRelease,
+      durationSeconds: 48,
       width: 1440,
       height: 810,
       linkedinUrl: 'https://www.linkedin.com/posts/sid-ahmed-larabi_3dinteractive-interactiongestuelle-daezveloppementlogiciel-activity-7523136374909198336-Z9Il',
@@ -403,6 +421,9 @@ export const projects = [
     walkthrough: {
       src: '/projects/walkthroughs/georges-reception.mp4',
       poster: '/projects/walkthroughs/georges-reception.jpg',
+      title: 'Georges Réception, passation de service à l’hôtel',
+      uploadDate: originalWalkthroughRelease,
+      durationSeconds: 28,
       linkedinUrl: 'https://www.linkedin.com/posts/sid-ahmed-larabi_hotellerie-logicielmetier-uxdesign-activity-7523723325123170304-cYRp',
       description: 'Sur des données fictives, la vidéo suit un message client jusqu’à la consigne et à sa transmission à l’équipe suivante.',
     },
@@ -430,8 +451,11 @@ export const projects = [
     walkthrough: {
       src: '/projects/walkthroughs/monaco-rush.mp4',
       poster: '/projects/walkthroughs/monaco-rush.jpg',
+      title: 'Monaco Rush, aperçu du jeu automobile',
+      uploadDate: originalWalkthroughRelease,
+      durationSeconds: 10,
       width: 1280, height: 720,
-      description: 'Un aperçu du jeu d’arcade et de ses commandes.',
+      description: 'Aperçu de Monaco Rush, le jeu d’arcade automobile d’Optimum Tech, et de ses commandes.',
     },
   }),
   project({
@@ -446,6 +470,9 @@ export const projects = [
     walkthrough: {
       src: '/projects/walkthroughs/mc-pao.mp4',
       poster: '/projects/walkthroughs/mc-pao.jpg',
+      title: 'MC Pao, prototype de jeu de plateforme en pixel art',
+      uploadDate: originalWalkthroughRelease,
+      durationSeconds: 30,
       width: 1280, height: 720,
       description: 'Des images du prototype en mouvement, entre sauts, décors et animations du personnage.',
     },
@@ -463,6 +490,9 @@ export const projects = [
     walkthrough: {
       src: '/projects/walkthroughs/boubou-digital.mp4',
       poster: '/projects/walkthroughs/boubou-digital.jpg',
+      title: 'L’Aventure de Boubou, jeu éducatif en 3D',
+      uploadDate: originalWalkthroughRelease,
+      durationSeconds: 33,
       linkedinUrl: 'https://www.linkedin.com/posts/sid-ahmed-larabi_edtech-jeueducatif-developpementweb-activity-7524761333515444225-AlSs',
       description: 'La démonstration montre une mission dans un cabinet virtuel où l’enfant apprend à reconnaître les instruments.',
     },

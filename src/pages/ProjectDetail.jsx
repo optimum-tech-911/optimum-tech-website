@@ -6,9 +6,11 @@ import { ContactActions } from '../components/ContactActions';
 import { Footer } from '../components/Footer';
 import { Navbar } from '../components/Navbar';
 import { ProjectPreview } from '../components/ProjectPreview';
+import { ProjectVideoPlayer } from '../components/ProjectVideoPlayer';
 import { SEO } from '../components/SEO';
 import { useTheme } from '../context/ThemeContext';
 import { getProjectBySlug, PROJECT_STATUS, projectCaseStudies } from '../data/projects';
+import { projectVideoPath } from '../data/projectVideos';
 import { buildCanonicalUrl, buildWebPageSchema, schemaIds } from '../data/schema';
 import { siteMeta } from '../data/siteMeta';
 import { NotFoundPage } from './NotFound';
@@ -21,7 +23,7 @@ const detailSections = [
 ];
 
 const ProjectWalkthrough = ({ title, walkthrough, theme }) => {
-  const { src, poster, linkedinUrl, description, label = 'Le projet en vidéo', width = 1600, height = 1080 } = walkthrough;
+  const { linkedinUrl, description, label = 'Le projet en vidéo' } = walkthrough;
 
   return (
     <section
@@ -52,20 +54,11 @@ const ProjectWalkthrough = ({ title, walkthrough, theme }) => {
           </a>
         )}
       </div>
-      <video
-        className="block h-auto w-full rounded-2xl bg-black"
-        src={src}
-        poster={poster}
-        width={width}
-        height={height}
-        controls
-        preload="none"
-        playsInline
-        aria-label={`Démonstration de ${title}`}
-        aria-describedby={description ? 'project-walkthrough-description' : undefined}
-      >
-        <a href={src}>Ouvrir la vidéo de {title}</a>
-      </video>
+      <ProjectVideoPlayer
+        title={`Démonstration de ${title}`}
+        walkthrough={walkthrough}
+        descriptionId={description ? 'project-walkthrough-description' : undefined}
+      />
     </section>
   );
 };
@@ -199,15 +192,15 @@ export const ProjectDetailPage = () => {
                     </a>
                   )}
                   {walkthrough && (
-                    <a
-                      href="#demonstration"
+                    <Link
+                      to={`${projectVideoPath(project.slug)}/`}
                       className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-bold transition hover:border-[#0A84FF]/50 ${
                         theme === 'dark' ? 'border-white/15 bg-white/5 text-white' : 'border-black/10 bg-white text-black'
                       }`}
                     >
                       Voir la démonstration
                       <Play className="h-4 w-4" aria-hidden="true" />
-                    </a>
+                    </Link>
                   )}
                 </div>
               )}

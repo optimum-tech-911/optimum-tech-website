@@ -11,6 +11,7 @@ import { SeoLandingRoute } from './pages/SeoLandingRoute.jsx';
 import { Projects } from './pages/Projects.jsx';
 import { Games } from './pages/Games.jsx';
 import { ProjectDetailPage } from './pages/ProjectDetail.jsx';
+import { ProjectVideoPage } from './pages/ProjectVideo.jsx';
 import { SectorPage } from './pages/SectorPage.jsx';
 import { JobsPage } from './pages/Jobs.jsx';
 import { Contact } from './pages/Contact.jsx';
@@ -32,6 +33,7 @@ const serverPages = {
   Projects,
   Games,
   ProjectDetailPage,
+  ProjectVideoPage,
   SectorPage,
   JobsPage,
   Contact,

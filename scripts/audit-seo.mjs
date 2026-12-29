@@ -3,6 +3,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { indexableRoutes, staticPrerenderRoutes } from '../src/data/prerenderRoutes.js';
+import { buildProjectVideoSchema, projectVideoPath, videoProjects } from '../src/data/projectVideos.js';
 import { buildCanonicalUrl } from '../src/data/schema.js';
 import { siteMeta } from '../src/data/siteMeta.js';
 
@@ -12,6 +13,7 @@ const errors = [];
 const titles = new Set();
 const descriptions = new Set();
 const incoming = new Map(indexableRoutes.map((route) => [route, new Set()]));
+const watchPages = new Map(videoProjects.map((project) => [projectVideoPath(project.slug), project]));
 const htmlPath = (route) => path.join(distDir, route.slice(1), 'index.html');
 const decode = (value) => value
   .replace(/&#(\d+);/g, (_, number) => String.fromCodePoint(Number(number)))
@@ -51,6 +53,21 @@ for (const route of indexableRoutes) {
   check(visibleText.length > 300, `${route}: missing readable page content`);
   const structuredData = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((match) => JSON.parse(match[1]));
   check(structuredData.some((item) => item['@type'] === 'Organization'), `${route}: missing organization data`);
+  const project = watchPages.get(route);
+  if (project) {
+    const videos = structuredData.filter((item) => item['@type'] === 'VideoObject');
+    const expected = buildProjectVideoSchema(project);
+    check(videos.length === 1 && JSON.stringify(videos[0]) === JSON.stringify(expected),
+      `${route}: video metadata does not match the project`);
+    const main = visibleHtml.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] || '';
+    const players = [...main.matchAll(/<video\b[^>]*>/g)].map((match) => attributes(match[0]));
+    check(players.length === 1 &&
+      players[0].src === project.walkthrough.src &&
+      players[0].poster === project.walkthrough.poster &&
+      players[0].controls !== undefined,
+    `${route}: expected one native video player in the prerendered main content`);
+    check(main.includes(`href="/realisations/${project.slug}/"`), `${route}: missing link back to case study`);
+  }
   for (const schema of structuredData) {
     if (schema['@type'] === 'FAQPage') {
       for (const question of schema.mainEntity) {
@@ -96,6 +113,9 @@ for (const route of indexableRoutes) {
 for (const [route, links] of incoming) {
   check(route === '/' || links.size > 0, `${route}: no crawlable inbound link`);
 }
+for (const [route, project] of watchPages) {
+  check(incoming.get(route)?.has(`/realisations/${project.slug}`), `${route}: missing link from case study`);
+}
 
 const sitemap = await fs.readFile(path.join(distDir, 'sitemap.xml'), 'utf8');
 check(sitemap.includes('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'), 'Incorrect sitemap namespace');
@@ -103,6 +123,17 @@ const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) =>
 check(sitemapUrls.length === indexableRoutes.length, 'Sitemap route count differs from indexable routes');
 check(new Set(sitemapUrls).size === sitemapUrls.length, 'Duplicate sitemap URLs');
 for (const route of indexableRoutes) check(sitemapUrls.includes(buildCanonicalUrl(route)), `${route}: absent from sitemap`);
+check(sitemap.includes('xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"'), 'Incorrect video sitemap namespace');
+const videoEntries = [...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>((?:(?!<\/url>)[\s\S])*?<video:video>[\s\S]*?<\/video:video>)\s*<\/url>/g)];
+check(videoEntries.length === watchPages.size, 'Sitemap video count differs from watch page count');
+for (const [route, project] of watchPages) {
+  const video = buildProjectVideoSchema(project);
+  const rows = videoEntries.filter((entry) => entry[1] === video.url);
+  check(rows.length === 1 &&
+    decode(rows[0][2].match(/<video:content_loc>([^<]+)<\/video:content_loc>/)?.[1] || '') === video.contentUrl &&
+    decode(rows[0][2].match(/<video:thumbnail_loc>([^<]+)<\/video:thumbnail_loc>/)?.[1] || '') === video.thumbnailUrl,
+  `${route}: video sitemap entries are missing or inconsistent`);
+}
 
 const notFound = await fs.readFile(path.join(distDir, '404.html'), 'utf8');
 check(/name="robots" content="noindex, follow"/.test(notFound), '404 page must be noindex');
@@ -118,5 +149,5 @@ if (errors.length) {
   console.error([...new Set(errors)].join('\n'));
   process.exitCode = 1;
 } else {
-  console.log(`SEO audit passed: ${indexableRoutes.length} pages, unique metadata, canonicals, readable HTML, matching FAQs, internal links, assets, sitemap and crawler rules.`);
+  console.log(`SEO audit passed: ${indexableRoutes.length} pages, including ${watchPages.size} watch pages, with matching metadata, links, assets, sitemap and crawler rules.`);
 }

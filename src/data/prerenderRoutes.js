@@ -1,4 +1,5 @@
 import { caseStudyProjects, sectorPages } from './projects.js';
+import { projectVideoPath, videoProjects } from './projectVideos.js';
 import { localPages, servicePages } from './seoPages.js';
 
 export const indexableBlogSlugs = [
@@ -24,6 +25,7 @@ export const indexableRoutes = [
   '/realisations',
   '/jeux',
   ...caseStudyProjects.map((project) => `/realisations/${project.slug}`),
+  ...videoProjects.map((project) => projectVideoPath(project.slug)),
   ...Object.keys(sectorPages).map((slug) => `/secteurs/${slug}`),
   '/a-propos',
   '/contact',
