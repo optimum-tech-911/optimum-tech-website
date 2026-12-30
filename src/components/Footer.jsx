@@ -194,12 +194,12 @@ export const Footer = () => {
         }`}>
           <p>© {currentYear} Optimum Tech. {t('footer.rights') || 'Tous droits réservés.'}</p>
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-3 md:justify-end">
-            <Link to="/privacy-policy/" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`}>Confidentialité</Link>
-            <Link to="/cookie-policy/" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`}>Cookies</Link>
-            <button type="button" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`} onClick={openCookieSettings}>
+            <Link reloadDocument to="/privacy-policy/" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`}>Confidentialité</Link>
+            <Link reloadDocument to="/cookie-policy/" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`}>Cookies</Link>
+            <button type="button" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`} data-analytics-ignore="true" onClick={openCookieSettings}>
               {t('cookies.settingsTitle')}
             </button>
-            <Link to="/policy/" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`}>Mentions légales</Link>
+            <Link reloadDocument to="/policy/" className={`transition-colors ${theme === 'dark' ? 'hover:text-white' : 'hover:text-black'}`}>Mentions légales</Link>
           </div>
         </div>
       </div>

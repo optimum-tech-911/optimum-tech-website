@@ -1,104 +1,50 @@
-import React from 'react';
-import { Navbar } from '../components/Navbar';
-import { Footer } from '../components/Footer';
-import { SEO } from '../components/SEO.jsx';
-import { useTheme } from '../context/ThemeContext';
+import { PolicyPage, PolicySection } from '../components/PolicyPage';
 
-const cookieRows = [
-  ['Cookies fonctionnels', 'Maintien de préférences utiles au fonctionnement du site, comme le thème ou certains choix utilisateur.'],
-  ['Mesure d’audience', 'Après consentement, mesure des pages consultées, boutons utilisés et projets ouverts afin de comprendre les parcours les plus utiles. Un identifiant aléatoire limité à la session est utilisé, sans enregistrer le contenu des formulaires.'],
-  ['Scripts techniques', 'Chargement de scripts nécessaires à certains services du site lorsque ceux-ci sont activés.'],
-  ['Publicité', 'La présence d’un compte AdSense est déclarée dans le code source, mais l’affichage publicitaire dépend de l’approbation et de la configuration effectives du site.'],
-];
-
-export const CookiePolicy = () => {
-  const { theme } = useTheme();
-
-  return (
-    <div
-      className={`min-h-screen flex flex-col transition-colors duration-500 ${
-        theme === 'dark' ? 'bg-[#050505] text-white' : 'bg-[#F5F5F7] text-black'
-      }`}
-    >
-      <SEO
-        path="/cookie-policy"
-        title="Politique de cookies | Optimum Tech"
-        description="Informations sur les cookies, scripts et choix de consentement sur le site Optimum Tech."
-        robots="noindex, follow"
-      />
-      <Navbar />
-      <main className="px-4 py-28 md:px-6">
-        <section className="mx-auto max-w-4xl">
-          <div
-            className={`rounded-[2.5rem] border px-6 py-10 md:px-10 md:py-14 ${
-              theme === 'dark'
-                ? 'border-white/10 bg-white/5'
-                : 'border-black/10 bg-white/80 shadow-xl'
-            }`}
-          >
-            <h1 className="text-4xl font-bold tracking-tight md:text-6xl">
-              Politique de cookies
-            </h1>
-            <p className={`mt-5 max-w-3xl text-base leading-8 md:text-lg ${theme === 'dark' ? 'text-white/72' : 'text-black/72'}`}>
-              Cette page détaille les usages du site liés aux préférences fonctionnelles,
-              aux scripts techniques et à l’éventuelle couche publicitaire dans une
-              formulation claire pour les visiteurs.
-            </p>
-          </div>
-        </section>
-
-        <section className="mx-auto mt-10 max-w-4xl space-y-6">
-          <section
-            className={`rounded-[2rem] border p-6 md:p-8 ${
-              theme === 'dark'
-                ? 'border-white/10 bg-white/5'
-                : 'border-black/10 bg-white/80 shadow-lg'
-            }`}
-          >
-            <h2 className="text-2xl font-bold tracking-tight md:text-3xl">Quels usages sont identifiés</h2>
-            <div className="mt-6 grid gap-4">
-              {cookieRows.map(([title, desc]) => (
-                <div
-                  key={title}
-                  className={`rounded-[1.5rem] border p-4 ${
-                    theme === 'dark' ? 'border-white/10 bg-black/20' : 'border-black/10 bg-black/5'
-                  }`}
-                >
-                  <h3 className="text-lg font-semibold">{title}</h3>
-                  <p className={`mt-3 text-sm leading-7 ${theme === 'dark' ? 'text-white/74' : 'text-black/74'}`}>
-                    {desc}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          <section
-            className={`rounded-[2rem] border p-6 md:p-8 ${
-              theme === 'dark'
-                ? 'border-white/10 bg-white/5'
-                : 'border-black/10 bg-white/80 shadow-lg'
-            }`}
-          >
-            <h2 className="text-2xl font-bold tracking-tight md:text-3xl">Gestion du consentement</h2>
-            <div className={`mt-5 space-y-4 text-base leading-8 ${theme === 'dark' ? 'text-white/76' : 'text-black/76'}`}>
-              <p>
-                Le suivi comportemental reste désactivé tant que le visiteur n’a pas accepté
-                la catégorie analytics. Le choix peut être modifié depuis le centre de
-                préférences.
-              </p>
-              <p>
-                Les événements enregistrés contiennent le type d’action, un libellé court, le
-                chemin de la page et, lorsqu’il s’agit du portfolio, l’identifiant du projet.
-                Les paramètres d’URL, adresses IP et contenus saisis dans les formulaires ne
-                sont pas stockés dans cette mesure first-party.
-              </p>
-            </div>
-          </section>
-
-        </section>
-      </main>
-      <Footer />
-    </div>
-  );
-};
+export const CookiePolicy = () => (
+  <PolicyPage
+    path="/cookie-policy"
+    title="Politique de cookies"
+    description="La mesure d’audience est facultative. Pour modifier votre choix, ouvrez les paramètres, activez ou désactivez les statistiques, puis enregistrez."
+  >
+    <PolicySection title="Préférences et connexion">
+      <p>
+        Votre navigateur mémorise la langue, le thème et votre choix de mesure d’audience
+        dans le stockage local. Ces préférences restent sur votre appareil jusqu’à leur
+        modification ou à la suppression des données du site. Le site utilise également
+        ce stockage pour maintenir la session des utilisateurs autorisés après connexion.
+      </p>
+    </PolicySection>
+    <PolicySection title="Ce que vous autorisez en acceptant les statistiques">
+      <p>
+        Optimum Tech mesure les pages vues, les projets consultés et les boutons utilisés.
+        Un identifiant aléatoire relie ces actions pendant la session de l’onglet.
+        Google Analytics 4 peut aussi utiliser des cookies, notamment <code>_ga</code>,
+        pour distinguer les visites et mesurer les demandes envoyées. La durée de ces cookies
+        dépend des réglages du service et de votre navigateur.
+      </p>
+      <p>
+        Le jeu et les guides de <a href="https://gmk.optimumtech.fr/confidentialite/">GMK Monaco Rush</a>{' '}
+        reçoivent uniquement la réponse oui ou non à la demande de consentement. En cas d’accord,
+        le jeu peut mesurer les débuts et les fins de partie. Vous pouvez jouer sans accepter.
+      </p>
+    </PolicySection>
+    <PolicySection title="Publicité">
+      <p>
+        Les paramètres de ce site concernent les statistiques. Ils n’activent pas les cookies
+        publicitaires. Lorsqu’une page propose des annonces personnalisées, votre choix
+        publicitaire est demandé séparément. La{' '}
+        <a href="/privacy-policy/">politique de confidentialité</a> explique le rôle de Google
+        AdSense et les options de désactivation.
+      </p>
+    </PolicySection>
+    <PolicySection title="Changer d’avis">
+      <p>
+        Le bouton « Modifier mes choix de cookies » en haut de cette page et le lien
+        « Paramètres des cookies » en pied de page permettent de retirer votre accord.
+        Le retrait arrête la mesure des visites suivantes sur ce navigateur. Pour effacer
+        les cookies déjà enregistrés, utilisez les réglages de votre navigateur.
+        Supprimer toutes les données d’un site peut aussi effacer vos préférences et vous déconnecter.
+      </p>
+    </PolicySection>
+  </PolicyPage>
+);

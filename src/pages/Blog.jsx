@@ -50,16 +50,14 @@ export const BlogPage = () => {
             <div className="max-w-4xl">
               <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#0A84FF]/20 bg-[#0A84FF]/10 px-4 py-2 text-xs font-semibold text-[#0A84FF]">
                 <Sparkles className="h-4 w-4" />
-                Blog croissance digitale France
+                Guides Optimum Tech
               </div>
               <h1 className="max-w-4xl text-3xl font-bold leading-[1.08] tracking-tight sm:text-4xl md:text-6xl">
-                Des ressources utiles pour mieux décider avant d’investir dans un site, une application, un outil métier ou une stratégie de visibilité digitale
+                Sites web et applications pour les entreprises
               </h1>
               <p className={`mt-5 max-w-3xl text-base leading-8 md:text-xl ${theme === 'dark' ? 'text-white/70' : 'text-black/70'}`}>
-                Le blog Optimum Tech s’adresse aux entreprises locales, commerces, cabinets,
-                indépendants et PME qui veulent mieux cadrer une décision autour d’un site,
-                d’une web app, d’un outil métier, d’une automatisation utile ou de leur
-                visibilité digitale.
+                Comment comparer deux devis, vérifier votre site sur mobile ou choisir un outil pour votre équipe ?
+                Nos guides proposent des tests à réaliser vous-même et des exemples tirés de nos projets.
               </p>
             </div>
 
@@ -78,24 +76,24 @@ export const BlogPage = () => {
               ))}
             </div>
 
-            <div className="mt-10 grid gap-4 md:grid-cols-3">
+            <nav aria-label="Guides pratiques" className="mt-8 grid gap-4 md:grid-cols-3">
               {[
-                'Articles axés sur des décisions concrètes, pas sur du remplissage SEO',
-                'Contenus signés par l’équipe Optimum Tech et reliés aux services du site',
-                'Navigation pensée pour passer d’un guide à une page utile sans impasse',
-              ].map((item) => (
-                <div
-                  key={item}
-                  className={`rounded-2xl border px-4 py-4 text-sm leading-7 ${
-                    theme === 'dark'
-                      ? 'border-white/10 bg-black/20 text-white/75'
-                      : 'border-black/10 bg-black/5 text-black/75'
+                ['site-internet-professionnel-entreprise-france-2026', 'Tester mon site sur mobile'],
+                ['combien-coute-creation-site-web-professionnel-france', 'Comparer deux devis sur 24 mois'],
+                ['application-web-sur-mesure-rentable-entreprises', 'Évaluer le besoin d’une application'],
+              ].map(([slug, label]) => (
+                <Link
+                  key={slug}
+                  to={`/blog/${slug}/`}
+                  className={`flex items-center justify-between gap-3 rounded-2xl border px-4 py-4 text-sm font-medium leading-6 transition hover:border-[#0A84FF] ${
+                    theme === 'dark' ? 'border-white/20 text-white' : 'border-black/20 text-black'
                   }`}
                 >
-                  {item}
-                </div>
+                  {label}
+                  <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+                </Link>
               ))}
-            </div>
+            </nav>
           </div>
         </section>
 
@@ -105,7 +103,7 @@ export const BlogPage = () => {
               <p className={`text-sm uppercase tracking-[0.18em] ${theme === 'dark' ? 'text-white/45' : 'text-black/45'}`}>
                 À la une
               </p>
-              <h2 className="text-3xl font-bold tracking-tight">Articles piliers</h2>
+              <h2 className="text-3xl font-bold tracking-tight">Notre sélection</h2>
             </div>
           </div>
 
@@ -186,9 +184,8 @@ export const BlogPage = () => {
             </p>
             <h2 className="text-3xl font-bold tracking-tight">Guides consultables</h2>
             <p className={`mt-3 max-w-3xl text-base leading-8 ${theme === 'dark' ? 'text-white/70' : 'text-black/70'}`}>
-              Chaque article ci-dessous est accessible depuis le site, lié à des pages utiles
-              et conçu pour aider un dirigeant à comprendre une décision web, applicative,
-              opérationnelle ou SEO avant d’acheter une prestation.
+              Choisissez un guide selon votre priorité du moment, du premier devis
+              à la mise à jour de votre fiche Google.
             </p>
           </div>
 

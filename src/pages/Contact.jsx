@@ -322,12 +322,11 @@ export const Contact = () => {
                 Contact
               </p>
               <h1 className="mt-3 text-3xl font-bold tracking-tight md:text-5xl">
-                Un point de contact simple pour cadrer un besoin web, applicatif ou digital
+                Demander un devis à Optimum Tech
               </h1>
               <p className={`mt-5 max-w-3xl text-base leading-8 ${theme === 'dark' ? 'text-white/72' : 'text-black/72'}`}>
-                Cette page sert à décrire votre contexte de manière utile. Vous pouvez envoyer
-                une demande générale ou choisir un type de projet pour nous aider à préparer
-                une réponse plus précise.
+                Indiquez votre activité, ce que vous souhaitez créer ou améliorer et vos délais.
+                Si vous avez déjà un site, ajoutez son adresse à votre message.
               </p>
             </div>
             <div className="grid gap-4 sm:grid-cols-2">
@@ -343,7 +342,7 @@ export const Contact = () => {
                     }`}
                 >
                   <p className="text-xs uppercase tracking-[0.16em] text-[#0A84FF]">{title}</p>
-                  <p className="mt-2 text-sm leading-7">{value}</p>
+                  <p className="mt-2 break-words text-sm leading-7">{value}</p>
                 </div>
               ))}
             </div>
@@ -515,9 +514,9 @@ export const Contact = () => {
                   </div>
                 )}
 
-                <p className={`text-sm leading-6 ${theme === 'dark' ? 'text-white/50' : 'text-black/50'}`}>
-                  En envoyant ce formulaire, vous acceptez que nous utilisions ces informations uniquement pour répondre à votre demande.{' '}
-                  <Link to="/privacy-policy" className="font-medium text-[#0A84FF]">Confidentialité</Link>
+                <p className={`text-sm leading-6 ${theme === 'dark' ? 'text-white/75' : 'text-black/75'}`}>
+                  Optimum Tech utilise vos coordonnées et votre message pour répondre à votre demande.{' '}
+                  <a href="/privacy-policy/" target="_blank" rel="noopener noreferrer" className="font-medium underline underline-offset-4">Utilisation de vos données et droits</a>
                 </p>
 
                 <button disabled={isSubmitting} aria-busy={isSubmitting} type="submit" className="flex min-h-14 w-full items-center justify-center gap-3 rounded-xl bg-[#0A84FF] px-6 py-4 text-base font-bold text-white shadow-xl shadow-[#0A84FF]/20 transition-all hover:-translate-y-0.5 hover:bg-[#0576e6] active:translate-y-0 disabled:opacity-70 disabled:hover:translate-y-0">

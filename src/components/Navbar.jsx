@@ -226,7 +226,7 @@ export const Navbar = () => {
 
   const blogMenu = [
     {
-      title: 'Guides piliers',
+      title: 'Guides pratiques',
       links: [
         { to: '/blog', label: 'Tous les articles', description: 'Voir toute la bibliothèque de contenus.' },
         { to: '/blog/site-vitrine-ou-web-app-que-choisir-pour-son-activite', label: 'Site vitrine ou web app' },
@@ -316,14 +316,14 @@ export const Navbar = () => {
         </div>
 
         <div className="flex items-center gap-2 flex-shrink-0">
-          {/* Login Button */}
+          {/* Website quote */}
           <Link
-            to="/auth"
+            to="/contact/?type=web"
             className={`hidden items-center justify-center whitespace-nowrap rounded-lg px-6 py-3 text-base font-bold transition-all duration-300 xl:inline-flex ${
               theme === 'dark' ? 'border border-[#0A84FF] bg-[#0A84FF] text-[#050607]' : 'border border-[#050607] bg-[#050607] text-white hover:border-[#0A84FF]'
             }`}
           >
-            Espace client
+            {t('nav.webQuote')}
           </Link>
 
           {/* Theme Toggle */}
@@ -499,11 +499,11 @@ export const Navbar = () => {
               ))}
               <div className="h-px w-full bg-current opacity-10 my-2" />
               <Link
-                to="/auth"
+                to="/contact/?type=web"
                 onClick={() => setMobileMenuOpen(false)}
                 className="flex min-h-12 items-center rounded-xl bg-[#0A84FF] px-4 text-base font-bold text-white"
               >
-                Espace client
+                {t('nav.webQuote')}
               </Link>
               <div className="flex flex-wrap gap-2">
                 {LANG_OPTIONS.map((opt) => (

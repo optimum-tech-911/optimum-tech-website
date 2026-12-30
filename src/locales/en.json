@@ -5,7 +5,7 @@
     "contact": "Contact",
     "services": "Services",
     "policy": "Policy",
-    "login": "Client Portal"
+    "webQuote": "Website quote"
   },
   "hero": {
     "eyebrow": "Optimum Tech · Montpellier and Hérault",
@@ -215,13 +215,14 @@
   },
   "cookies": {
     "bannerTitle": "Privacy & Cookies",
-    "bannerText": "We use cookies to optimize the performance and security of our platform.",
-    "acceptAll": "Accept all",
-    "rejectAll": "Reject all",
+    "policyLink": "Learn about cookies",
+    "bannerText": "With your permission, Optimum Tech and Google Analytics measure visits and interactions on this site and in GMK Monaco Rush. You can decline and change your mind at any time.",
+    "acceptAll": "Accept",
+    "rejectAll": "Decline",
     "settings": "Settings",
     "settingsTitle": "Cookie settings",
     "analyticsTitle": "Analytics",
-    "analyticsDesc": "Enable analytics cookies to help us improve the platform.",
+    "analyticsDesc": "Allow visit statistics, clicks, form submission events and gameplay events. This choice does not enable ads.",
     "save": "Save preferences",
     "cancel": "Cancel",
     "reopen": "Settings"

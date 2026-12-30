@@ -55,17 +55,17 @@ export const MenuPage = () => {
               <ArrowRight className="h-4 w-4 opacity-70 group-hover:translate-x-0.5 transition-transform" />
             </Link>
             <Link
-              to="/policy"
+              reloadDocument to="/policy/"
               className="group relative flex items-center justify-between rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white hover:bg-white/10"
             >
               <span>{t('nav.policy')}</span>
               <ArrowRight className="h-4 w-4 opacity-70 group-hover:translate-x-0.5 transition-transform" />
             </Link>
             <Link
-              to="/auth"
+              to="/contact/?type=web"
               className="group relative flex items-center justify-between rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white hover:bg-white/10"
             >
-              <span>{t('nav.login') || 'Log in'}</span>
+              <span>{t('nav.webQuote')}</span>
               <ArrowRight className="h-4 w-4 opacity-70 group-hover:translate-x-0.5 transition-transform" />
             </Link>
           </div>

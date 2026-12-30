@@ -6,9 +6,10 @@ let sessionPrefs = null;
 export const getPrefs = () => {
   if (typeof window === 'undefined') return null;
 
+  if (sessionPrefs) return sessionPrefs;
   try {
-    const v = localStorage.getItem(KEY);
-    return v ? JSON.parse(v) : sessionPrefs;
+    const prefs = JSON.parse(localStorage.getItem(KEY));
+    return typeof prefs?.analytics === 'boolean' ? prefs : null;
   } catch {
     return sessionPrefs;
   }
@@ -20,19 +21,30 @@ export const setPrefs = (prefs) => {
     sessionPrefs = null;
   } catch {
     sessionPrefs = prefs;
+    // A previous grant must not survive a failed attempt to store a refusal.
+    if (!prefs.analytics) {
+      try { localStorage.removeItem(KEY); } catch { /* Storage is unavailable. */ }
+    }
   }
   window.dispatchEvent(new Event(CHANGE_EVENT));
 };
 
 export const hasConsent = (category) => {
-  const prefs = getPrefs();
-  if (!prefs) return false;
-  return !!prefs[category];
+  return getPrefs()?.[category] === true;
 };
+
+// Never initialize analytics on a disclosure page, even for returning visitors.
+export const canMeasure = () =>
+  typeof window !== 'undefined' &&
+  !/^\/(?:admin|auth|privacy-policy|cookie-policy|policy)(?:\/|$)/i.test(window.location.pathname) &&
+  hasConsent('analytics');
 
 export const subscribeToConsent = (callback) => {
   const handleStorage = (event) => {
-    if (event.key === KEY || event.key === null) callback();
+    if (event.key === KEY || event.key === null) {
+      sessionPrefs = null;
+      callback();
+    }
   };
 
   window.addEventListener(CHANGE_EVENT, callback);

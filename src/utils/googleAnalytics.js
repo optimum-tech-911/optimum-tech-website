@@ -1,4 +1,4 @@
-import { hasConsent } from './cookies.js';
+import { canMeasure } from './cookies.js';
 
 const MEASUREMENT_ID = 'G-81DWTXG9MZ';
 const DISABLE_KEY = `ga-disable-${MEASUREMENT_ID}`;
@@ -12,8 +12,6 @@ const advertisingDenied = {
 let initialized = false;
 let analyticsGranted = false;
 let lastPageView = null;
-
-const canMeasure = () => hasConsent('analytics') && !/^\/(?:admin|auth)(?:\/|$)/i.test(window.location.pathname);
 
 const readPageLocation = () => {
   const { origin, pathname, searchParams } = new URL(window.location.href);

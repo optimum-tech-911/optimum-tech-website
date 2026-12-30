@@ -36,6 +36,15 @@ export const BlogArticlePage = () => {
     .map((href) => indexableBlogPosts.find((item) => `/blog/${item.slug}` === href))
     .filter(Boolean);
   const commercialLinksBySlug = {
+    'site-internet-professionnel-entreprise-france-2026': [
+      { to: '/realisations/le-petit-bougiote/', label: 'Le menu numérique du Petit Bougiote' },
+      { to: '/realisations/the-porters/video/', label: 'Voir la démonstration de The Porters' },
+      { to: '/creation-site-web/', label: 'Création de site web professionnel' },
+    ],
+    'combien-coute-creation-site-web-professionnel-france': [
+      { to: '/realisations/the-porters/', label: 'The Porters, simulateur et éditeur de contenu' },
+      { to: '/creation-site-web/', label: 'Création de site web professionnel' },
+    ],
     'site-vitrine-ou-web-app-que-choisir-pour-son-activite': [
       { to: '/creation-site-web', label: 'Création de site web professionnel' },
       { to: '/application-web-sur-mesure', label: 'Développement d’application web sur mesure' },
@@ -194,7 +203,7 @@ export const BlogArticlePage = () => {
               >
                 <div className="inline-flex items-center gap-2 text-sm font-semibold text-[#0A84FF]">
                   <Target className="h-4 w-4" />
-                  Cible
+                  À qui s’adresse ce guide ?
                 </div>
                 <p className={`mt-3 text-sm leading-7 ${theme === 'dark' ? 'text-white/75' : 'text-black/75'}`}>
                   {post.audience}
@@ -210,7 +219,7 @@ export const BlogArticlePage = () => {
           </div>
 
           <div className="mx-auto mt-10 grid max-w-5xl gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
-            <div className="space-y-10">
+            <div className="min-w-0 space-y-10">
               <section
                 className={`rounded-[2rem] border p-6 md:p-8 ${
                   theme === 'dark'

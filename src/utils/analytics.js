@@ -1,4 +1,4 @@
-import { hasConsent } from './cookies.js';
+import { canMeasure, hasConsent, subscribeToConsent } from './cookies.js';
 
 const SESSION_KEY = 'ot_analytics_session';
 const MAX_LABEL_LENGTH = 120;
@@ -37,8 +37,7 @@ const cleanTarget = (value) => {
 };
 
 export const trackBehavior = async ({ eventName, category, label, projectId = null, targetUrl = null }) => {
-  if (typeof window === 'undefined' || !hasConsent('analytics')) return;
-  if (window.location.pathname.startsWith('/admin') || window.location.pathname.startsWith('/auth')) return;
+  if (!canMeasure()) return;
 
   const sessionId = getSessionId();
   if (!sessionId) return;
@@ -55,7 +54,7 @@ export const trackBehavior = async ({ eventName, category, label, projectId = nu
 
   try {
     const { supabase } = await import('../../supabaseClient');
-    if (!supabase) return;
+    if (!supabase || !canMeasure()) return;
     await supabase.rpc('record_analytics_event', payload);
   } catch (error) {
     if (import.meta.env.DEV) console.warn('Analytics event was not recorded:', error);
@@ -90,12 +89,21 @@ const getClickDetails = (element) => {
 export const installClickTracking = () => {
   if (typeof document === 'undefined') return () => {};
 
+  const resetSessionOnRefusal = () => {
+    if (hasConsent('analytics')) return;
+    try { window.sessionStorage.removeItem(SESSION_KEY); } catch { /* Storage is unavailable. */ }
+  };
+  resetSessionOnRefusal();
+  const unsubscribe = subscribeToConsent(resetSessionOnRefusal);
   const handleClick = (event) => {
     const element = event.target.closest('a, button, [data-analytics-label]');
-    if (!element || element.dataset.analyticsIgnore === 'true') return;
+    if (!element || element.closest('[data-analytics-ignore="true"]')) return;
     trackBehavior(getClickDetails(element));
   };
 
   document.addEventListener('click', handleClick, { capture: true });
-  return () => document.removeEventListener('click', handleClick, { capture: true });
+  return () => {
+    unsubscribe();
+    document.removeEventListener('click', handleClick, { capture: true });
+  };
 };

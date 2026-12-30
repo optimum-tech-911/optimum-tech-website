@@ -13,88 +13,122 @@ import siteWebImage from "../assets/blog/presence-en-ligne-personnalisee.webp";
 export const blogPosts = [
   {
     slug: 'site-internet-professionnel-entreprise-france-2026',
-    title: 'Pourquoi un site internet professionnel reste essentiel pour une entreprise',
-    heroTitle: 'Votre entreprise mérite mieux qu’une simple présence en ligne',
+    title: 'Votre site web aide-t-il vos clients à vous contacter ?',
+    heroTitle: 'Testez le parcours de vos clients sur mobile',
     description:
-      'Un site internet professionnel aide une entreprise à présenter son offre clairement, rassurer ses prospects et faciliter la prise de contact.',
+      'Testez sur mobile ce que vos clients voient depuis votre fiche Google. Repérez les obstacles entre la recherche d’un service et la prise de contact.',
     excerpt:
-      'Un site web bien conçu ne sert pas seulement à exister en ligne. Il aide aussi à expliquer l’offre, inspirer confiance et orienter vers l’action.',
+      'Un client appelle pour savoir si vous intervenez à Montpellier alors que la réponse figure sur votre site. Ouvrez la page qu’il a consultée. Sur son téléphone, à quel endroit pouvait-il trouver cette information ?',
     category: 'Création de site web',
     targetKeyword: 'site internet professionnel entreprise france',
     audience: 'PME, indépendants, commerces locaux, artisans et structures de service',
-    readTime: '7 min',
+    readTime: '3 min',
     publishedAt: '2026-03-27',
+    updatedAt: '2026-12-30',
     featured: true,
     heroTheme: 'from-sky-500/20 via-cyan-500/10 to-emerald-500/20',
     image: siteWebImage,
-    cta: 'Demandez un site conçu pour clarifier votre offre et faciliter les prises de contact.',
+    cta: 'Envoyez-nous l’adresse de la page et la question que vos clients vous posent encore après l’avoir lue.',
     sections: [
       {
-        heading: 'Un site web reste un point de contact disponible en continu',
+        heading: 'Rejouer une demande réelle sur mobile',
         paragraphs: [
-          'Dans de nombreux secteurs, un prospect consulte d’abord le site d’une entreprise avant de la contacter. Si ce site est lent, flou ou incomplet, la confiance s’érode avant même le premier échange.',
-          'Un bon site internet présente vos services, montre votre professionnalisme, répond aux questions fréquentes et guide le visiteur vers une action claire : appeler, demander un devis ou réserver.',
+          'Reprenez une question reçue cette semaine. Demandez à une personne qui connaît peu votre entreprise de chercher la réponse sur son téléphone. Pour un artisan, la consigne pourrait être « Vous avez un volet bloqué à Montpellier. Cherchez si cette entreprise peut venir chez vous et comment demander une intervention. »',
+          'Faites-la partir du lien de votre fiche Google, d’un résultat de recherche ou du QR code que vous distribuez. Laissez-la naviguer sans lui indiquer où appuyer. Notez le premier endroit où elle hésite et les mots qu’elle cherche à l’écran.',
         ],
       },
       {
-        heading: 'Ce que vos clients attendent vraiment',
+        heading: 'Repérer ce qui bloque la prise de contact',
         paragraphs: [
-          'Vos prospects veulent comprendre rapidement ce que vous faites, à qui vous vous adressez et pourquoi votre approche mérite leur attention.',
-          'Un site bien structuré met en avant votre valeur, vos réalisations, votre manière de travailler et vos points de contact. Il aide surtout à réduire les hésitations au moment de passer à l’action.',
+          'Pour chaque étape, notez ce que la personne a trouvé seule, ce qui lui a demandé de l’aide et ce qu’elle a abandonné. Gardez une capture de la page en cause pour vérifier la correction sur le même écran.',
+        ],
+        table: {
+          caption: 'Quatre vérifications depuis un téléphone',
+          headers: ['À vérifier', 'Si la personne hésite'],
+          rows: [
+            ['Service demandé', 'Reprenez le nom courant de la prestation dans le titre de la page.'],
+            ['Lieu d’intervention', 'Indiquez les communes réellement desservies près de la prestation.'],
+            ['Exemple comparable', 'Ajoutez une réalisation qui décrit le problème de départ et le travail effectué.'],
+            ['Contact', 'Placez un numéro cliquable ou un lien vers la demande de devis juste après les informations utiles.'],
+          ],
+        },
+      },
+      {
+        heading: 'Choisir la bonne action selon le métier',
+        paragraphs: [
+          'Pour Le Petit Bougiote, nous avons relié les QR codes du restaurant à son menu numérique. Pour tester ce parcours, scannez le code imprimé à table, cherchez un plat et vérifiez que son prix est lisible sans agrandir l’écran.',
+          'Chez The Porters, un consultant en portage salarial peut estimer ses revenus avec un simulateur. Le test utile consiste à faire varier une hypothèse, à retrouver le résultat puis à repérer comment poser une question à l’équipe.',
+          'Quels renseignements devez-vous donner à un client pour qu’il puisse passer à l’étape suivante ? La réponse vous indique ce qui mérite une place juste avant le bouton de contact.',
         ],
       },
       {
-        heading: 'Les gains concrets pour une entreprise',
+        heading: 'Vérifier que la demande arrive à destination',
         paragraphs: [
-          'Un site professionnel aide à être trouvé sur Google, à capter des recherches locales pertinentes et à centraliser les demandes entrantes.',
-          'Il peut aussi intégrer des formulaires plus précis, la prise de rendez-vous, le paiement, le click and collect, la livraison, un espace client ou des automatisations utiles selon l’activité.',
-        ],
-      },
-      {
-        heading: 'Pourquoi cela reste stratégique aujourd’hui',
-        paragraphs: [
-          'Les attentes ont évolué : les visiteurs comparent vite, consultent sur mobile et attendent des parcours simples. Une entreprise avec un site daté peut renvoyer une image moins rassurante, même si son savoir-faire est solide.',
-          'Le site web n’est donc pas seulement une question de design. C’est un support commercial, éditorial et relationnel qui peut soutenir la visibilité, la crédibilité et le contact.',
+          'Sur votre propre site, envoyez une demande portant la mention « Test interne » avec vos coordonnées professionnelles. Vérifiez le message de confirmation, puis ouvrez la boîte de réception ou le tableau de bord utilisé par votre équipe. Contrôlez que le service demandé et le moyen de réponse y figurent.',
+          'Si la confirmation apparaît sans que le message arrive, traitez ce problème en premier. Une fois la correction en place, refaites le parcours depuis le lien d’origine avec un autre téléphone.',
         ],
       },
     ],
   },
   {
     slug: 'combien-coute-creation-site-web-professionnel-france',
-    title: 'Combien coûte la création d’un site web professionnel en France',
-    heroTitle: 'Le vrai coût d’un site web bien pensé',
+    title: 'Combien coûte un site web professionnel sur deux ans ?',
+    heroTitle: 'Comparez deux devis de site web sur 12 et 24 mois',
     description:
-      'Comprendre le coût d’un site web professionnel en France : budget, options, erreurs à éviter et éléments qui influencent réellement le niveau de prestation.',
+      'Calculez le coût d’un site web sur un et deux ans avec un exemple chiffré. Comparez les frais de création, la maintenance et les abonnements de chaque devis.',
     excerpt:
-      'Le prix d’un site dépend moins du nombre de pages que du travail réel nécessaire pour le rendre utile, crédible et exploitable.',
+      'Un site moins cher à la commande peut revenir plus cher après deux ans. Pour comparer deux devis, séparez les frais de départ des dépenses qui reviennent chaque mois.',
     category: 'Création de site web',
     targetKeyword: 'cout creation site web professionnel france',
     audience: 'Dirigeants, commerçants, professions libérales et porteurs de projet',
-    readTime: '6 min',
+    readTime: '3 min',
     publishedAt: '2026-03-27',
+    updatedAt: '2026-12-30',
     heroTheme: 'from-blue-500/20 via-indigo-500/10 to-cyan-500/20',
     image: coutSiteImage,
-    cta: 'Parlons d’un site adapté à votre budget, à votre contexte et à vos priorités.',
+    cta: 'Décrivez les pages à créer, les outils à relier et les mises à jour que vous souhaitez faire vous-même. Nous pourrons distinguer le coût du lancement et celui du suivi.',
     sections: [
       {
-        heading: 'Le prix d’un site ne se juge pas isolément',
+        heading: 'Définir ce que chaque devis doit couvrir',
         paragraphs: [
-          'Un site peu cher mais mal pensé peut coûter plus cher à long terme qu’un site mieux cadré, plus clair et plus simple à exploiter.',
-          'La bonne question n’est pas seulement combien cela coûte, mais ce que ce budget finance réellement : structure, contenu, crédibilité, visibilité et facilité de contact.',
+          'Prenons une entreprise qui veut présenter trois prestations, recevoir des demandes de devis et modifier ses textes en autonomie. Elle fournit ses photos. Qui rédige les pages, configure le formulaire, vérifie la réception des demandes et forme la personne chargée des mises à jour ? Demandez une réponse écrite à chaque prestataire.',
+          'Une page peut aussi contenir un outil à part entière. Sur le site de The Porters, le simulateur de revenus sert aux consultants, tandis que l’éditeur visuel permet à l’équipe de modifier ses contenus et de consulter leur historique. Pour un projet de ce type, demandez un chiffrage distinct du simulateur et de l’outil d’édition.',
         ],
       },
       {
-        heading: 'Les éléments qui influencent le budget',
+        heading: 'Calculer le total à 12 et 24 mois',
         paragraphs: [
-          'Le niveau de design, la qualité du copywriting, l’optimisation mobile, le SEO, les intégrations, la vitesse, la sécurité et la gestion du contenu influencent directement le coût.',
-          'Un site vitrine simple n’a pas le même budget qu’un site avec prise de rendez-vous, paiements, espace client, automatisation et tableaux de bord.',
+          'Les deux devis ci-dessous sont fictifs. Ces montants servent uniquement à illustrer le calcul. Ils ne représentent ni les tarifs d’Optimum Tech ni une moyenne du marché français.',
+          'Dans cet exemple, les deux offres couvrent le même site vitrine. L’hébergement, le nom de domaine et la maintenance sont compris dans les mensualités dès le premier mois. Les prix restent fixes pendant deux ans, sans frais supplémentaires.',
+        ],
+        table: {
+          caption: 'Exemple fictif, montants hors taxes cumulés depuis le lancement',
+          headers: ['Devis et durée', 'Création + mensualités = total'],
+          rows: [
+            ['A sur 12 mois', '1 500 € + 12 × 70 € = 2 340 €'],
+            ['B sur 12 mois', '2 400 € + 12 × 20 € = 2 640 €'],
+            ['A sur 24 mois', '1 500 € + 24 × 70 € = 3 180 €'],
+            ['B sur 24 mois', '2 400 € + 24 × 20 € = 2 880 €'],
+          ],
+        },
+      },
+      {
+        heading: 'Trouver le mois où les deux budgets se rejoignent',
+        paragraphs: [
+          'Le devis B demande 900 € de plus au lancement et coûte 50 € de moins chaque mois. En divisant 900 par 50, on obtient 18 mois. À cette date, les deux projets ont coûté 2 760 € chacun. À un an, A coûte 300 € de moins. À deux ans, B coûte 300 € de moins.',
+          'Si B facture en supplément deux interventions à 150 € chacune sur les deux ans et que A les inclut, cet avantage disparaît. Pour vérifier ce point, demandez le prix d’une modification précise, par exemple ajouter une quatrième prestation et modifier le formulaire associé.',
         ],
       },
       {
-        heading: 'Ce qui fait vraiment la différence',
+        heading: 'Reprendre le calcul avec vos propres devis',
         paragraphs: [
-          'La vraie valeur se trouve dans la clarté de l’offre, les appels à l’action, les pages utiles pour Google et la capacité du site à orienter un visiteur vers une demande sérieuse.',
-          'Si votre site répond aux objections des clients et simplifie la prise de contact, il devient un levier commercial plus cohérent qu’une simple dépense de présence.',
+          'Utilisez la même base de prix pour toutes les offres, hors taxes ou toutes taxes comprises. Ajoutez au coût de création les mensualités, les renouvellements annuels et les interventions prévues pendant la période. Vérifiez chaque ligne pour éviter de compter deux fois une prestation déjà incluse.',
+        ],
+        bullets: [
+          'Quel sera le prix de renouvellement du domaine et des licences après la première année ?',
+          'Quelles modifications sont comprises dans la maintenance et comment le temps supplémentaire est-il facturé ?',
+          'Qui détient les accès au domaine, à l’hébergement et à l’administration du site ?',
+          'À la fin du contrat, quels fichiers et contenus pourrez-vous récupérer, à quel coût et dans quel délai ?',
         ],
       },
     ],

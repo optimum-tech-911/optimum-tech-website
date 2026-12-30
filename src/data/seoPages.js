@@ -1981,59 +1981,60 @@ export const localPages = [
   {
     slug: 'referencement-seo-sete',
     navLabel: 'SEO Sète',
-    heroEyebrow: 'Page locale SEO',
+    heroEyebrow: 'Visibilité locale à Sète',
     title: 'Référencement SEO à Sète | Optimum Tech',
+    updatedAt: '2026-12-30',
     description:
-      'Améliorez votre visibilité locale à Sète avec une stratégie SEO propre : architecture, contenus, pages locales, snippets et optimisation orientée demandes entrantes.',
-    h1: 'Référencement SEO à Sète pour améliorer votre visibilité locale',
+      'Optimum Tech accompagne les entreprises de Sète pour relier leurs pages de services, leur fiche Google et les demandes de devis reçues sur mobile.',
+    h1: 'Référencement local à Sète',
     intro:
-      'Cette page cible les entreprises qui veulent remonter sur des recherches locales à Sète avec une stratégie propre, utile et centrée sur des requêtes à intention commerciale.',
+      'Que voit un client qui cherche votre métier à Sète sans connaître votre nom ? Nous vérifions quelle page il trouve, si elle répond à sa question et comment il peut vous joindre depuis son téléphone.',
     primaryKeyword: 'référencement SEO sète',
     secondaryKeywords: ['seo local sète', 'agence seo sète', 'visibilité google sète'],
     benefits: [
-      'Optimisation on-page et architecture SEO locale',
-      'Travail des titles, descriptions, entités et pages business',
-      'Contenus pensés pour des recherches transactionnelles',
-      'Amélioration de la présentation de marque dans les résultats',
+      'Recherches qui amènent des visiteurs sur votre site',
+      'Pages adaptées aux services que vous proposez à Sète',
+      'Coordonnées et horaires cohérents avec votre fiche Google',
+      'Appels et demandes de devis faciles à lancer sur mobile',
     ],
     sections: [
       {
-        title: 'Mieux ressortir sur Google à l’échelle locale',
+        title: 'Que cherche une personne qui prépare un repas de groupe à Sète ?',
         paragraphs: [
-          'Pour des requêtes comme référencement SEO Sète ou agence web Sète, Google compare la clarté de l’offre, la pertinence géographique, la profondeur des pages et la qualité globale des signaux.',
-          'Nous améliorons ces signaux avec une structure propre, des pages de services fortes, des liens internes utiles et des métadonnées cohérentes.',
+          'Prenons un restaurant qui reçoit des groupes sur réservation. Pour la recherche « restaurant pour 20 personnes à Sète », le premier doute porte sur la capacité de la salle. Le visiteur veut ensuite connaître les menus, les conditions de réservation et la marche à suivre pour vérifier une date.',
+          'La page peut indiquer le nombre de places et donner un exemple de menu. Le formulaire de réservation peut ensuite demander la date, le service du midi ou du soir et le nombre de convives, en plus des coordonnées du client.',
         ],
       },
       {
-        title: 'Un SEO qui sert aussi le taux de conversion',
+        title: 'Vérifier le trajet depuis Google jusqu’à la réservation',
         paragraphs: [
-          'Être visible ne suffit pas. Il faut aussi que la page donne envie de cliquer, rassure rapidement et mène naturellement vers un échange, un devis ou un contact.',
-          'Le travail SEO doit donc aller de pair avec le copywriting, le design d’information et la clarté de vos CTA.',
+          'Ouvrez le lien de votre fiche Google sur un téléphone. Vérifiez les horaires, surtout si les jours d’ouverture changent en été. Essayez ensuite de retrouver les informations sur les groupes et de lancer un appel sans recopier le numéro.',
+          'Si la carte du restaurant est uniquement disponible dans un PDF, les informations essentielles peuvent aussi figurer en texte sur la page. Les clients pourront les lire sans agrandir le document sur leur écran.',
         ],
       },
       {
-        title: 'Notre méthode',
+        title: 'Choisir la première amélioration',
         paragraphs: [
-          'Nous partons des requêtes locales les plus utiles, puis nous relions ce travail aux pages commerciales, à la compréhension de l’offre et à la qualité du parcours mobile.',
-          'Cela évite de traiter le SEO comme une couche isolée déconnectée de la conversion.',
+          'Dans Google Search Console, repérez les recherches liées au service et regardez quelles pages apparaissent. Si les visiteurs arrivent sur la carte du restaurant, un lien vers les menus de groupe à cet endroit peut leur éviter de chercher dans tout le site.',
+          'Pour suivre les effets du changement, comparez les visites et les demandes de groupes sur des périodes similaires. À Sète, une comparaison entre juillet et novembre risque de refléter surtout la saison touristique.',
         ],
       },
     ],
     faq: [
       {
-        question: 'Combien de temps faut-il pour voir des effets SEO ?',
+        question: 'Faut-il créer une page pour chaque commune desservie ?',
         answer:
-          'Cela dépend du niveau de concurrence, de l’état du site et de la qualité des signaux en place. En général, le SEO se travaille dans la durée, pas en quelques jours.',
+          'Une page commune suffit souvent si les prestations et les conditions sont identiques. Une page dédiée devient utile quand une commune a des horaires, un lieu d’accueil ou des modalités d’intervention spécifiques.',
       },
       {
-        question: 'Le snippet Google peut-il être forcé ?',
+        question: 'Que préparer pour un premier échange sur le référencement local ?',
         answer:
-          'Non. On améliore les signaux que Google peut utiliser, mais l’affichage final des titres, descriptions et sitelinks reste à sa discrétion.',
+          'Envoyez l’adresse de votre site, le lien de votre fiche Google si vous en avez une, la prestation que vous voulez faire connaître et deux ou trois questions que vos clients posent souvent.',
       },
     ],
     relatedLinks: [
       { to: '/referencement-seo', label: 'Référencement SEO local' },
-      { to: '/creation-site-web-sete', label: 'Création site web à Sète' },
+      { to: '/creation-site-web-sete', label: 'Création de site web à Sète' },
       { to: '/site-internet-entreprise-locale', label: 'Site internet pour entreprise locale' },
       { to: '/contact', label: 'Obtenir un premier avis SEO' },
     ],
@@ -2044,54 +2045,55 @@ export const localPages = [
   {
     slug: 'automatisation-ia-occitanie',
     navLabel: 'Automatisation IA Occitanie',
-    heroEyebrow: 'Page locale Occitanie',
+    heroEyebrow: 'Suivi des demandes en Occitanie',
     title: 'Automatisation IA en Occitanie | Optimum Tech',
+    updatedAt: '2026-12-30',
     description:
-      'Optimum Tech accompagne les entreprises en Occitanie avec des solutions d’automatisation IA orientées productivité, traitement des leads et gain de temps opérationnel.',
-    h1: 'Automatisation IA pour entreprises en Occitanie',
+      'Découvrez comment une PME en Occitanie peut trier les demandes de devis, repérer les informations manquantes et préparer des réponses à valider avec son équipe.',
+    h1: 'Automatisation et IA pour les entreprises d’Occitanie',
     intro:
-      'Cette page vise les entreprises d’Occitanie qui cherchent des solutions concrètes pour traiter plus vite leurs demandes, fluidifier leurs processus et mieux exploiter leurs outils digitaux.',
-    primaryKeyword: 'automatisation IA entreprise france',
+      'Votre équipe recopie les demandes du site dans un tableau avant de rappeler chaque client ? Nous pouvons relier votre formulaire à vos outils de suivi et vous aider à choisir les étapes qui méritent une relecture humaine.',
+    primaryKeyword: 'automatisation IA Occitanie',
     secondaryKeywords: ['automatisation ia occitanie', 'solution ia entreprise occitanie', 'workflow ia pme'],
     benefits: [
-      'Angle régional distinct du service national',
-      'Cas d’usage concrets pour PME et structures locales',
-      'Maillage avec création de site, SEO et contact',
-      'Positionnement compatible avec une offre sur toute la France',
+      'Création d’une fiche à partir du formulaire de devis',
+      'Repérage des informations à demander au client',
+      'Répartition des demandes par secteur géographique',
+      'Préparation d’une réponse que votre équipe peut corriger',
     ],
     sections: [
       {
-        title: 'Pourquoi l’Occitanie est un bon terrain pour ces solutions',
+        title: 'Du formulaire au rappel pour une entreprise de dépannage',
         paragraphs: [
-          'Beaucoup d’entreprises régionales ont des besoins très concrets : qualification de demandes, suivi client, centralisation d’informations, préparation de réponses ou automatisation de tâches administratives.',
-          'Une approche claire et pragmatique permet d’introduire l’IA là où elle fait vraiment gagner du temps, sans transformer l’organisation en usine à gaz.',
+          'Imaginons une PME qui intervient à Montpellier et autour du bassin de Thau. Une personne écrit « Mon volet est bloqué à Frontignan, je suis libre jeudi matin ». Le formulaire contient son téléphone, mais le message ne précise ni le type de volet ni son mode de commande.',
+          'Le système peut créer une fiche dans le tableau de suivi et affecter la demande à l’équipe du secteur. La personne chargée du rappel retrouve le message d’origine et les questions à poser. Le créneau souhaité reste à confirmer avec le technicien.',
         ],
       },
       {
-        title: 'Un accompagnement relié au business',
+        title: 'Quand une règle suffit et quand l’IA peut aider',
         paragraphs: [
-          'Nos interventions peuvent être reliées à votre site web, vos formulaires, votre acquisition locale, votre suivi commercial ou vos flux internes selon votre maturité digitale.',
-          'L’objectif reste le même : moins de friction, plus de réactivité et une structure numérique plus efficace.',
+          'Si le formulaire propose une liste de communes, une règle peut associer chaque commune à une équipe. Si la demande arrive en texte libre, l’IA peut en extraire la commune et préparer une question sur le type de volet.',
+          'Une adresse ambiguë, une demande inhabituelle ou un doute sur le secteur doivent rester visibles dans la liste des dossiers à vérifier. L’équipe garde la main sur les prix et les rendez-vous.',
         ],
       },
       {
-        title: 'Notre méthode',
+        title: 'Tester le suivi avant de le généraliser',
         paragraphs: [
-          'Nous cadrons d’abord le point de friction réel, puis nous regardons quelles données, quelles validations et quels outils doivent être reliés pour produire un gain de temps crédible.',
-          'Cette approche garde le projet lisible et plus facile à maintenir sur la durée.',
+          'Préparez quelques demandes anonymisées, dont un doublon, une demande sans commune et un message qui concerne deux interventions. Pour chaque cas, notez qui devrait recevoir la demande et les informations à vérifier.',
+          'Comparez ensuite le temps de saisie, le nombre de corrections et les demandes restées sans réponse avec votre méthode habituelle. Ces observations permettent de décider quelles étapes conserver ou simplifier.',
         ],
       },
     ],
     faq: [
       {
-        question: 'Faut-il déjà avoir un gros volume pour automatiser ?',
+        question: 'Peut-on garder notre tableau de suivi actuel ?',
         answer:
-          'Non. Même un volume modéré peut justifier une automatisation si les tâches reviennent souvent et consomment un temps important.',
+          'Cela dépend des possibilités de connexion de votre outil. Le premier point à vérifier est la façon dont il accepte une nouvelle demande et reconnaît une fiche déjà créée.',
       },
       {
-        question: 'Peut-on relier IA et site web ?',
+        question: 'Que faire si la connexion entre les outils échoue ?',
         answer:
-          'Oui, par exemple pour qualifier des leads, répondre plus vite, mieux orienter les demandes ou enrichir vos processus après soumission de formulaire.',
+          'Prévoyez une copie de la demande dans le canal d’origine, un signalement à la personne chargée du suivi et une vérification des doublons avant de relancer le transfert.',
       },
     ],
     relatedLinks: [

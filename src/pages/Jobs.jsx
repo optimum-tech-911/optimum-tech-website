@@ -143,18 +143,18 @@ const contentByLang = {
     ],
     processTitle: 'Comment postuler',
     processItems: [
-      'Envoyez votre profil, votre experience et votre zone geographique',
-      'Precisez le poste qui vous interesse',
-      'Ajoutez vos langues, secteurs et disponibilite',
-      'Si vous avez des resultats, contacts ou references, mentionnez-les clairement',
+      'Précisez le poste qui vous intéresse',
+      'Résumez votre expérience et indiquez votre zone géographique',
+      'Mentionnez vos langues de travail, vos secteurs et vos disponibilités',
+      'Ajoutez un exemple de mission que vous pouvez partager',
     ],
-    finalTitle: 'Une approche plus forte pour recruter',
+    finalTitle: 'Quelle expérience raconter dans votre candidature ?',
     finalBody:
-      "Cette page fonctionne mieux si elle vend une opportunité plutôt qu’une demande d’aide. Elle positionne Optimum Tech comme un endroit où des profils commerciaux et techniques peuvent gagner, évoluer et profiter d’un vrai potentiel.",
+      'Choisissez une situation en lien avec la mission. Expliquez en quelques lignes ce que vous avez fait et ce qui a changé grâce à votre intervention. Gardez les noms et coordonnées de vos clients confidentiels.',
     finalPoints: [
-      'Affichez un systeme de reward ou commission tres simple',
-      'Mettez en avant vos services les plus faciles a vendre',
-      'Demandez le poste vise des le premier contact',
+      'En prospection, comment avez-vous identifié le besoin de votre interlocuteur dès le premier échange ?',
+      'Pour une mise en relation, comment avez-vous vérifié que les deux parties souhaitaient échanger ?',
+      'En développement, quel problème avez-vous résolu et comment avez-vous vérifié la solution ?',
     ],
   },
   en: {
@@ -280,15 +280,15 @@ const contentByLang = {
       'Send your profile, experience, and geographic area',
       'Tell us which role you want',
       'Add your languages, sectors, and availability',
-      'If you have results, contacts, or references, mention them clearly',
+      'Include an example of a project you can share',
     ],
-    finalTitle: 'A stronger recruiting angle',
+    finalTitle: 'Which experience should you share?',
     finalBody:
-      'This page works better when it sells an opportunity rather than asking for help. It positions Optimum Tech as a place where commercial and technical profiles can win, grow, and benefit from real upside.',
+      'Choose a situation relevant to the role. In a few sentences, describe what you did and what changed as a result. Keep client names and contact details private.',
     finalPoints: [
-      'Show a very simple reward or commission model',
-      'Highlight the services that are easiest to sell',
-      'Ask for the target role from the first contact',
+      'In sales, how did you identify what a prospect needed during your first conversation?',
+      'For a referral, how did you check that both parties wanted an introduction?',
+      'In development, what problem did you solve and how did you test your solution?',
     ],
   },
 };
@@ -441,7 +441,7 @@ export const JobsPage = () => {
                       <div className="mt-8 grid gap-6 md:grid-cols-2">
                         <div>
                           <h4 className="text-sm font-semibold uppercase tracking-[0.2em] text-[#0A84FF]">
-                            Responsibilities
+                            {lang === 'fr' ? 'Missions' : 'Responsibilities'}
                           </h4>
                           <ul className="mt-4 space-y-3">
                             {role.responsibilities.map((item) => (
@@ -459,7 +459,7 @@ export const JobsPage = () => {
                         </div>
                         <div>
                           <h4 className="text-sm font-semibold uppercase tracking-[0.2em] text-[#0A84FF]">
-                            Ideal profile
+                            {lang === 'fr' ? 'Profil recherché' : 'Ideal profile'}
                           </h4>
                           <ul className="mt-4 space-y-3">
                             {role.profile.map((item) => (
@@ -570,17 +570,6 @@ export const JobsPage = () => {
                 >
                   <Mail className="h-4 w-4" />
                   {copy.primaryCta}
-                </Link>
-                <Link
-                  to="/contact"
-                  className={`inline-flex items-center justify-center gap-3 rounded-full border px-7 py-4 text-sm font-semibold transition-all hover:scale-[1.02] ${
-                    theme === 'dark'
-                      ? 'border-white/10 bg-white/5 text-white hover:bg-white/10'
-                      : 'border-black/10 bg-white/70 text-black hover:bg-white'
-                  }`}
-                >
-                  Contact page
-                  <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>
             </div>

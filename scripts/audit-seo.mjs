@@ -26,6 +26,26 @@ const check = (condition, message) => { if (!condition) errors.push(message); };
 assert.equal(new Set(indexableRoutes).size, indexableRoutes.length, 'Duplicate indexable routes');
 assert.equal(new Set(staticPrerenderRoutes).size, staticPrerenderRoutes.length, 'Duplicate prerender routes');
 
+// Verify ownership without third-party ad scripts on the agency site.
+const adsTxt = await fs.readFile(path.join(distDir, 'ads.txt'), 'utf8');
+const publisher = adsTxt.match(/^google\.com,\s*(pub-\d{16}),\s*DIRECT,\s*f08c47fec0942fa0\s*$/m)?.[1];
+check(Boolean(publisher), 'ads.txt: missing direct Google publisher record');
+for (const route of staticPrerenderRoutes) {
+  const html = await fs.readFile(htmlPath(route), 'utf8');
+  const accountTags = [...html.matchAll(/<meta\b[^>]*>/g)]
+    .map((match) => attributes(match[0])).filter((tag) => tag.name === 'google-adsense-account');
+  check(accountTags.length === 1 && accountTags[0].content === `ca-${publisher}`,
+    `${route}: AdSense verification tag must match ads.txt`);
+  check(!/adsbygoogle\.js|fundingchoicesmessages\.google\.com|googletagmanager\.com\/gtag\/js/i.test(html),
+    `${route}: unexpected ad or analytics script in the initial document`);
+  if (indexableRoutes.includes(route)) {
+    check(!/href="\/(?:admin|auth)\/?"/i.test(html), `${route}: public navigation points to the admin area`);
+    for (const policy of ['privacy-policy', 'cookie-policy', 'policy']) {
+      check(html.includes(`href="/${policy}/"`), `${route}: missing link to ${policy}`);
+    }
+  }
+}
+
 for (const route of indexableRoutes) {
   let html;
   try { html = await fs.readFile(htmlPath(route), 'utf8'); }

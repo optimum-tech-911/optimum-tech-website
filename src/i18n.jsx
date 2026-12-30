@@ -10,7 +10,7 @@ const I18nContext = createContext({ lang: 'fr', dir: 'ltr', t: (k) => k, setLang
 const safeWindow = () => (typeof window === 'undefined' ? undefined : window);
 const getStoredLang = () => {
   const win = safeWindow();
-  if (!win?.localStorage) return null;
+  if (!win) return null;
   try {
     return win.localStorage.getItem('lang');
   } catch {
@@ -19,7 +19,7 @@ const getStoredLang = () => {
 };
 const setStoredLang = (value) => {
   const win = safeWindow();
-  if (!win?.localStorage) return;
+  if (!win) return;
   try {
     win.localStorage.setItem('lang', value);
   } catch {

@@ -12,6 +12,8 @@
   z-index: 1000;
 }
 .ot-cookie-content {
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
   border: 1px solid var(--ot-border);
   background: var(--ot-bg);
   backdrop-filter: blur(12px);
@@ -63,6 +65,8 @@
   z-index: 1001;
 }
 .ot-modal-card {
+  max-height: 95dvh;
+  overflow: auto;
   width: 96%;
   max-width: 520px;
   border: 1px solid var(--ot-border);
@@ -91,6 +95,8 @@
   opacity: 0.85;
 }
 .ot-switch {
+  flex: none;
+  margin-inline-start: 12px;
   position: relative;
   display: inline-block;
   width: 44px;
